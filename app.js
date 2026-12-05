@@ -298,7 +298,7 @@ function renderHome() {
     <p class="eyebrow">Your kitchen, one step ahead</p>
     <h1>Good evening, Bruno.</h1>
     <p class="subtitle">What shall we cook today?</p>
-    <form class="search-row" id="homeSearchForm"><div class="search-wrap"><input class="search" id="homeSearch" placeholder="Search recipes or ingredients…" aria-label="Search recipes or ingredients"></div><button class="primary">Search</button></form>
+    <form class="search-row" id="homeSearchForm"><div class="search-wrap"><input class="search" id="homeSearch" placeholder="Search recipes..." aria-label="Search recipes"></div><button class="primary">Search</button></form>
     <div class="quick-grid">
       <button class="quick-action" data-route="recipes"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h12l2 2v16H5z M8 8h8 M8 12h8 M8 16h6"/></svg>Find recipes</button>
       <button class="quick-action" id="homeAddProduct"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v17H6z M6 9h12 M9 6v1 M9 12v3 M8 20v2 M16 20v2"/></svg>Add product</button>
