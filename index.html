@@ -887,7 +887,7 @@
 
 
     .brand { display: inline-flex; align-items: center; justify-content: flex-start; gap: 0; }
-    .brand-logo { display: block; width: 200px; height: 42px; max-width: none; object-fit: fill; }
+    .brand-logo { display: block; width: 34px; height: 38px; object-fit: contain; border-radius: 8px; background: #e4eee6; }
     .brand-fallback { color: inherit; font: inherit; }
 
     #screen.cooking-mode { display: flex; justify-content: center; align-items: stretch; }
@@ -903,12 +903,73 @@
     .cook-video-frame:has(.cook-video-gif:not([hidden]))::after { display: none; }
 
     @media (max-width: 520px) {
-      .brand-logo { height: 36px; max-width: min(170px, 43vw); }
+
       #screen.cooking-mode .cook-top,
       #screen.cooking-mode .cook-bottom,
       #screen.cooking-mode .cook-video-placeholder,
       #screen.cooking-mode .cook-main { width: 100%; }
     }
+    [hidden] { display: none !important; }
+    .topbar { display: grid; grid-template-columns: 36px minmax(0, 1fr) 36px; border-radius: 0; }
+    .brand { grid-column: 2; justify-self: center; gap: 7px; color: #fff; }
+    .back-button { grid-column: 1; grid-row: 1; }
+    .ui-icon { width: 22px; height: 22px; }
+    .nav-item { color: #47574d; }
+    .nav-item.active { color: #163d2b; }
+    .quick-action { grid-template-rows: 24px auto; align-content: center; align-items: start; font-size: 11px; font-weight: 700; line-height: 1.2; }
+    .quick-action .ui-icon { width: 24px; height: 24px; }
+    .search-row { display: flex; align-items: center; gap: 8px; }
+    .search-row .search-wrap { flex: 1; min-width: 0; }
+    .search-row button { flex-shrink: 0; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    select, .sort-select {
+      appearance: none; padding-inline-end: 30px !important; font: inherit;
+      background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2347574d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") right 8px center / 15px no-repeat;
+    }
+    .sort-select { font-size: 12px; font-weight: 700; }
+    .servings-field select { border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; }
+    .recipe-card .food-art { min-height: 92px; }
+    .recipe-card .recipe-copy { padding: 10px 12px; }
+    .recipe-card .meta-row, .catalog-coming-soon { color: #47574d; }
+    .status-chip { color: #25513a; }
+    .status-chip.missing { color: #763723; }
+    .recipe-description, .ingredient-list { max-height: none; overflow: visible; }
+    .recipe-description, .recipe-more, .detail-body { background: transparent; }
+    .recipe-more { margin-bottom: 12px; color: #344d40; }
+    .recipe-more summary { cursor: pointer; font-weight: 700; }
+    .cook-screen { background: var(--cream); }
+    .cook-top { border-radius: 0; }
+    .cook-top .eyebrow, .cook-step-counter { color: #fff; }
+    .cook-top .progress-track { background: #567465; }
+    .cook-top .progress-fill { background: #d3f0ac; }
+    #screen.cooking-mode { display: block; overflow-y: auto !important; }
+    #screen.cooking-mode > .cook-screen { height: auto; min-height: 100%; }
+    .cook-screen .cook-main { flex: 0 0 auto; }
+    .cook-screen .cook-bottom { margin-top: auto; }
+    .cook-video-copy strong { font-size: .85rem; font-weight: 700; }
+    .cook-timer-panel { text-align: center; margin-inline: auto; width: min(100%, 360px); }
+    .timer-panel-heading, .timer-panel-bottom { justify-content: center; }
+    .timer-panel-bottom { flex-wrap: wrap; }
+    .timer-clock { font-size: clamp(24px, 6vw, 36px); }
+    .timer-actions { flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .timer-skip { margin-inline-start: 4px; }
+    .voice-help-row { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 6px 12px; margin: 8px auto; }
+    .voice-help-row .mic-toggle { display: inline-flex; gap: 6px; justify-content: center; align-items: center; width: auto; min-height: 44px; padding: 0 12px; border-radius: 12px; color: #fff; background: #294d3a; }
+    .voice-help-row .mic-toggle.is-on { background: #a8232a; color: #fff; }
+    .voice-help-row small { color: #40574b; }
+    .timer-alert { position: fixed; z-index: 76; top: max(8px, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); width: min(calc(100% - 24px), 480px); display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 14px; border-radius: 12px; background: #203d2e; color: #fff; }
+    .completion-rat { width: 90px; height: 90px; object-fit: contain; }
+    .shopping-quantity-controls input { width: 60px; min-width: 0; padding: 4px; }
+    .shopping-list-row { grid-template-columns: minmax(0, 1fr) auto auto; }
+    .stock-warning, .form-message { color: #773a18; }
+    .inline-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .quantity-limit:empty { display: none; }
+    .cook-completion-screen { justify-content: center; }
+    .completion-rat { display: block; margin-inline: auto; }
+    .form-message:empty { display: none; }
+    .product-card h3 { overflow-wrap: anywhere; }
+    .field { min-width: 0; }
+    :focus-visible { outline: 2px solid #347859; outline-offset: 3px; }
   </style>
 </head>
 <body>
@@ -917,28 +978,25 @@
     <header class="topbar">
       <button class="icon-button back-button is-hidden" id="backButton" aria-label="Go back">←</button>
       <button class="brand" data-route="home" aria-label="Go to home">
-        <img class="brand-logo" src="RatChef_Logo_Transparent.png" alt="Sous-Chef Ratchet" onerror="this.hidden=true;this.parentElement.querySelector('.brand-fallback').hidden=false">
-        <span class="brand-fallback" hidden>Sous-Chef Ratchet</span>
+        <img class="brand-logo" src="RatChef_Mascot.png" alt="">
+        <span class="brand-fallback">Sous-Chef Ratchet</span>
       </button>
-      <div class="topbar-actions">
-        <span class="demo-pill">Prototype</span>
-        <button class="avatar" data-route="other" aria-label="Open prototype information">B</button>
-      </div>
     </header>
 
     <section class="screen" id="screen" aria-live="polite"></section>
 
     <nav class="bottom-nav" aria-label="Main navigation">
-      <button class="nav-item active" data-route="home"><span aria-hidden="true">⌂</span><small>Home</small></button>
-      <button class="nav-item" data-route="recipes"><span aria-hidden="true">▤</span><small>Recipes</small></button>
-      <button class="nav-item" data-route="inventory"><span class="fridge-icon" aria-hidden="true"><i></i></span><small>Inventory</small></button>
-      <button class="nav-item" data-route="shopping"><span aria-hidden="true">🛒</span><small>Shopping</small></button>
-      <button class="nav-item" data-route="other"><span aria-hidden="true">☰</span><small>Other</small></button>
+      <button class="nav-item active" data-route="home"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 3l9 7v10H3z M9 20v-6h6v6"/></svg><small>Home</small></button>
+      <button class="nav-item" data-route="recipes"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h12l2 2v16H5z M8 8h8 M8 12h8 M8 16h6"/></svg><small>Recipes</small></button>
+      <button class="nav-item" data-route="inventory"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v17H6z M6 9h12 M9 6v1 M9 12v3 M8 20v2 M16 20v2"/></svg><small>Inventory</small></button>
+      <button class="nav-item" data-route="shopping"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h3l3 11h11l3-8H6 M9 20h.01 M18 20h.01"/></svg><small>Shopping</small></button>
+      <button class="nav-item" data-route="other"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z M9 9a3 3 0 1 1 4 2.8c-1 .4-1 1.2-1 2.2 M12 17h.01"/></svg><small>Help</small></button>
     </nav>
   </main>
 
   <div class="toast" id="toast" role="status"></div>
   <div class="modal-layer" id="modalLayer" aria-live="assertive"></div>
-  <script src="app.js?v=cooking-guide-v7-media-confirmation"></script>
+  <div class="timer-alert" id="timerAlert" role="alert" hidden><span></span><button class="secondary" type="button">Dismiss</button></div>
+  <script src="app.js?v=stage-6"></script>
 </body>
 </html>

@@ -7,7 +7,7 @@ const initialProducts = [
   { id: 1, name: 'Tomatoes', icon: '🍅', qty: '3 units', category: 'Vegetables', days: 2 },
   { id: 2, name: 'Spinach', icon: '🥬', qty: '1 bag', category: 'Vegetables', days: 1 },
   { id: 3, name: 'Onion', icon: '🧅', qty: '2 units', category: 'Vegetables', days: 9 },
-  { id: 4, name: 'Rice', icon: '🍚', qty: '1 pack', category: 'Pantry', days: 120 },
+  { id: 4, name: 'Rice', icon: '🍚', qty: '3 cups', category: 'Pantry', days: 120 },
   { id: 5, name: 'Eggs', icon: '🥚', qty: '6 units', category: 'Dairy', days: 12 }
 ];
 
@@ -15,133 +15,133 @@ const recipes = [
   {
     id: 'ratatouille', name: 'Ratatouille', icon: '🍲', art: 'orange', time: 55,
     image: 'images/recipes/Ratatouille.jpg',
-    difficulty: 'Medium', match: 'You have everything', missing: 0, full: true,
+    difficulty: 'Medium',
     description: 'A classic Provençal bake made with thinly sliced courgette, aubergine, pepper and ripe tomatoes. The vegetables soften together over a gently cooked onion, garlic and herb base, then finish with olive oil for a rich, fragrant dish. Serve warm as a main course with crusty bread, or as a side alongside grilled fish or chicken.',
     ingredients: [
-      { name: 'Courgette', icon: '🥒', quantity: '1 medium', available: true },
-      { name: 'Aubergine', icon: '🍆', quantity: '1 medium', available: true },
-      { name: 'Tomatoes', icon: '🍅', quantity: '3 medium', available: true },
-      { name: 'Red pepper', icon: '🫑', quantity: '1', available: true },
-      { name: 'Onion', icon: '🧅', quantity: '1 small', available: true },
-      { name: 'Garlic', icon: '🧄', quantity: '2 cloves', available: true },
-      { name: 'Fresh herbs', icon: '🌿', quantity: '1 small bunch', available: true },
-      { name: 'Olive oil', icon: '🫒', quantity: '2 tbsp', available: true }
+      { name: 'Courgette', icon: '🥒', quantity: '1 medium' },
+      { name: 'Aubergine', icon: '🍆', quantity: '1 medium' },
+      { name: 'Tomatoes', icon: '🍅', quantity: '3 medium' },
+      { name: 'Red pepper', icon: '🫑', quantity: '1' },
+      { name: 'Onion', icon: '🧅', quantity: '1 small' },
+      { name: 'Garlic', icon: '🧄', quantity: '2 cloves' },
+      { name: 'Fresh herbs', icon: '🌿', quantity: '1 small bunch' },
+      { name: 'Olive oil', icon: '🫒', quantity: '2 tbsp' }
     ]
   },
   {
     id: 'spinach-rice', name: 'Spinach rice bowl', icon: '🍛', art: 'green', time: 25,
     image: 'images/recipes/Spinach Rice Bowl.jpg',
-    difficulty: 'Easy', match: 'You have everything', missing: 0, full: false,
+    difficulty: 'Easy',
     description: 'A quick, balanced rice bowl with tender spinach folded through fluffy rice, sweet onion and garlic. A squeeze of lemon brightens the greens, while a little olive oil brings the ingredients together. It works as a light lunch on its own or as a simple side for roasted vegetables, fish or chicken.',
     ingredients: [
-      { name: 'Spinach', icon: '🥬', quantity: '1 bag', available: true },
-      { name: 'Rice', icon: '🍚', quantity: '1 cup', available: true },
-      { name: 'Onion', icon: '🧅', quantity: '½ small', available: true },
-      { name: 'Garlic', icon: '🧄', quantity: '1 clove', available: true },
-      { name: 'Vegetable stock', icon: '🥣', quantity: '250 ml', available: true },
-      { name: 'Olive oil', icon: '🫒', quantity: '1 tbsp', available: true },
-      { name: 'Lemon', icon: '🍋', quantity: '½', available: true }
+      { name: 'Spinach', icon: '🥬', quantity: '1 bag' },
+      { name: 'Rice', icon: '🍚', quantity: '1 cup' },
+      { name: 'Onion', icon: '🧅', quantity: '½ small' },
+      { name: 'Garlic', icon: '🧄', quantity: '1 clove' },
+      { name: 'Vegetable stock', icon: '🥣', quantity: '250 ml' },
+      { name: 'Olive oil', icon: '🫒', quantity: '1 tbsp' },
+      { name: 'Lemon', icon: '🍋', quantity: '½' }
     ]
   },
   {
     id: 'omelette', name: 'Garden omelette', icon: '🍳', art: 'yellow', time: 15,
     image: 'images/recipes/garden-omelette.jpg',
-    difficulty: 'Easy', match: 'Missing cheese', missing: 1, full: false,
+    difficulty: 'Easy',
     description: 'A soft, folded omelette filled with chopped spinach, tomato and onion for a fresh, savoury breakfast or light meal. The eggs are cooked gently so the centre stays tender, then finished with grated cheese for a creamy, golden filling. Serve straight from the pan with toast or a crisp green salad.',
     ingredients: [
-      { name: 'Eggs', icon: '🥚', quantity: '3', available: true },
-      { name: 'Spinach', icon: '🥬', quantity: '1 handful', available: true },
-      { name: 'Tomatoes', icon: '🍅', quantity: '1 small', available: true },
-      { name: 'Onion', icon: '🧅', quantity: '¼', available: true },
-      { name: 'Cheese', icon: '🧀', quantity: '30 g', available: false },
-      { name: 'Olive oil', icon: '🫒', quantity: '1 tsp', available: true }
+      { name: 'Eggs', icon: '🥚', quantity: '3' },
+      { name: 'Spinach', icon: '🥬', quantity: '1 handful' },
+      { name: 'Tomatoes', icon: '🍅', quantity: '1 small' },
+      { name: 'Onion', icon: '🧅', quantity: '¼' },
+      { name: 'Cheese', icon: '🧀', quantity: '30 g' },
+      { name: 'Olive oil', icon: '🫒', quantity: '1 tsp' }
     ]
   },
   {
     id: 'pasta', name: 'Tomato basil pasta', icon: '🍝', art: 'orange', time: 30,
     image: 'images/recipes/tomato-basil-pasta.jpg',
-    difficulty: 'Easy', match: 'Missing basil', missing: 1, full: false,
+    difficulty: 'Easy',
     description: 'A straightforward pasta supper with a bright sauce of ripe tomatoes, garlic and olive oil. The tomatoes simmer until soft and glossy, coating the pasta without making the dish heavy. Fresh basil adds a sweet, peppery finish, with a little grated cheese and black pepper to serve.',
     ingredients: [
-      { name: 'Pasta', icon: '🍝', quantity: '200 g', available: true },
-      { name: 'Tomatoes', icon: '🍅', quantity: '3 medium', available: true },
-      { name: 'Garlic', icon: '🧄', quantity: '2 cloves', available: true },
-      { name: 'Olive oil', icon: '🫒', quantity: '1 tbsp', available: true },
-      { name: 'Fresh basil', icon: '🌿', quantity: '1 small bunch', available: false },
-      { name: 'Parmesan', icon: '🧀', quantity: 'To serve', available: true }
+      { name: 'Pasta', icon: '🍝', quantity: '200 g' },
+      { name: 'Tomatoes', icon: '🍅', quantity: '3 medium' },
+      { name: 'Garlic', icon: '🧄', quantity: '2 cloves' },
+      { name: 'Olive oil', icon: '🫒', quantity: '1 tbsp' },
+      { name: 'Fresh basil', icon: '🌿', quantity: '1 small bunch' },
+      { name: 'Parmesan', icon: '🧀', quantity: 'To serve' }
     ]
   },
   {
     id: 'mushroom-risotto', name: 'Creamy mushroom risotto', icon: '🍄', art: 'green', time: 40,
     image: 'images/recipes/Creamy mushroom risotto.jpg',
-    difficulty: 'Medium', match: 'Missing 5 ingredients', missing: 5, full: false, catalogOnly: true,
+    difficulty: 'Medium', catalogOnly: true,
     description: 'A slow-stirred Italian rice dish with earthy mushrooms, softened onion and a savoury stock. Arborio rice releases its starch as it cooks, creating a naturally creamy texture. Finish with butter, Parmesan and black pepper for a warming main course.',
     ingredients: [
-      { name: 'Arborio rice', icon: '🍚', quantity: '180 g', available: true },
-      { name: 'Mushrooms', icon: '🍄', quantity: '200 g', available: false },
-      { name: 'Vegetable stock', icon: '🥣', quantity: '700 ml', available: false },
-      { name: 'White wine', icon: '🍷', quantity: '100 ml', available: false },
-      { name: 'Parmesan', icon: '🧀', quantity: '40 g', available: false },
-      { name: 'Onion', icon: '🧅', quantity: '1 small', available: true },
-      { name: 'Butter', icon: '🧈', quantity: '25 g', available: false }
+      { name: 'Arborio rice', icon: '🍚', quantity: '180 g' },
+      { name: 'Mushrooms', icon: '🍄', quantity: '200 g' },
+      { name: 'Vegetable stock', icon: '🥣', quantity: '700 ml' },
+      { name: 'White wine', icon: '🍷', quantity: '100 ml' },
+      { name: 'Parmesan', icon: '🧀', quantity: '40 g' },
+      { name: 'Onion', icon: '🧅', quantity: '1 small' },
+      { name: 'Butter', icon: '🧈', quantity: '25 g' }
     ]
   },
   {
     id: 'chicken-fajita-bowl', name: 'Chicken fajita bowl', icon: '🥙', art: 'orange', time: 35,
     image: 'images/recipes/Chicken fajita bowl.jpg',
-    difficulty: 'Easy', match: 'Missing 5 ingredients', missing: 5, full: false, catalogOnly: true,
+    difficulty: 'Easy', catalogOnly: true,
     description: 'A colourful bowl inspired by fajitas, with spiced chicken, charred peppers and warm rice. Add black beans for extra substance, then finish with avocado, lime and fresh coriander. The components are served separately so everyone can build their own bowl.',
     ingredients: [
-      { name: 'Rice', icon: '🍚', quantity: '1 cup', available: true },
-      { name: 'Chicken breast', icon: '🍗', quantity: '2 small', available: false },
-      { name: 'Bell peppers', icon: '🫑', quantity: '2', available: false },
-      { name: 'Black beans', icon: '🫘', quantity: '1 tin', available: false },
-      { name: 'Avocado', icon: '🥑', quantity: '1', available: false },
-      { name: 'Lime', icon: '🍋', quantity: '1', available: false },
-      { name: 'Onion', icon: '🧅', quantity: '1 small', available: true }
+      { name: 'Rice', icon: '🍚', quantity: '1 cup' },
+      { name: 'Chicken breast', icon: '🍗', quantity: '2 small' },
+      { name: 'Bell peppers', icon: '🫑', quantity: '2' },
+      { name: 'Black beans', icon: '🫘', quantity: '1 tin' },
+      { name: 'Avocado', icon: '🥑', quantity: '1' },
+      { name: 'Lime', icon: '🍋', quantity: '1' },
+      { name: 'Onion', icon: '🧅', quantity: '1 small' }
     ]
   },
   {
     id: 'pumpkin-soup', name: 'Roasted pumpkin soup', icon: '🎃', art: 'orange', time: 45,
     image: 'images/recipes/Roasted pumpkin soup.webp',
-    difficulty: 'Easy', match: 'Missing 4 ingredients', missing: 4, full: false, catalogOnly: true,
+    difficulty: 'Easy', catalogOnly: true,
     description: 'A smooth autumn soup made from roasted pumpkin, garlic and onion. Roasting deepens the pumpkin’s sweetness before it is blended with warm stock and a splash of cream. Serve with black pepper, toasted seeds and crusty bread.',
     ingredients: [
-      { name: 'Pumpkin', icon: '🎃', quantity: '600 g', available: false },
-      { name: 'Cream', icon: '🥛', quantity: '100 ml', available: false },
-      { name: 'Vegetable stock', icon: '🥣', quantity: '500 ml', available: false },
-      { name: 'Garlic', icon: '🧄', quantity: '2 cloves', available: false },
-      { name: 'Onion', icon: '🧅', quantity: '1', available: true },
-      { name: 'Olive oil', icon: '🫒', quantity: '1 tbsp', available: true }
+      { name: 'Pumpkin', icon: '🎃', quantity: '600 g' },
+      { name: 'Cream', icon: '🥛', quantity: '100 ml' },
+      { name: 'Vegetable stock', icon: '🥣', quantity: '500 ml' },
+      { name: 'Garlic', icon: '🧄', quantity: '2 cloves' },
+      { name: 'Onion', icon: '🧅', quantity: '1' },
+      { name: 'Olive oil', icon: '🫒', quantity: '1 tbsp' }
     ]
   },
   {
     id: 'chickpea-curry', name: 'Coconut chickpea curry', icon: '🍛', art: 'green', time: 30,
     image: 'images/recipes/Coconut chickpea curryjpg.jpg',
-    difficulty: 'Easy', match: 'Missing 4 ingredients', missing: 4, full: false, catalogOnly: true,
+    difficulty: 'Easy', catalogOnly: true,
     description: 'A comforting one-pot curry with chickpeas simmered in coconut milk, tomatoes and fragrant spices. The sauce becomes rich and gently thick as it cooks. Serve over rice with fresh coriander and a squeeze of lime for brightness.',
     ingredients: [
-      { name: 'Chickpeas', icon: '🫘', quantity: '1 tin', available: false },
-      { name: 'Coconut milk', icon: '🥥', quantity: '400 ml', available: false },
-      { name: 'Curry paste', icon: '🍛', quantity: '2 tbsp', available: false },
-      { name: 'Tomatoes', icon: '🍅', quantity: '2 medium', available: true },
-      { name: 'Rice', icon: '🍚', quantity: '1 cup', available: true },
-      { name: 'Onion', icon: '🧅', quantity: '1', available: true },
-      { name: 'Fresh coriander', icon: '🌿', quantity: 'A few sprigs', available: false }
+      { name: 'Chickpeas', icon: '🫘', quantity: '1 tin' },
+      { name: 'Coconut milk', icon: '🥥', quantity: '400 ml' },
+      { name: 'Curry paste', icon: '🍛', quantity: '2 tbsp' },
+      { name: 'Tomatoes', icon: '🍅', quantity: '2 medium' },
+      { name: 'Rice', icon: '🍚', quantity: '1 cup' },
+      { name: 'Onion', icon: '🧅', quantity: '1' },
+      { name: 'Fresh coriander', icon: '🌿', quantity: 'A few sprigs' }
     ]
   },
   {
     id: 'salmon-couscous', name: 'Lemon salmon couscous', icon: '🐟', art: 'yellow', time: 25,
     image: 'images/recipes/Lemon salmon couscous.webp',
-    difficulty: 'Medium', match: 'Missing 4 ingredients', missing: 4, full: false, catalogOnly: true,
+    difficulty: 'Medium', catalogOnly: true,
     description: 'A light Mediterranean-style plate of flaky salmon with fluffy couscous, cucumber and herbs. Lemon zest and juice bring freshness, while olive oil ties the grains and vegetables together. It is designed as a quick weeknight meal with bright, clean flavours.',
     ingredients: [
-      { name: 'Salmon fillet', icon: '🐟', quantity: '2', available: false },
-      { name: 'Couscous', icon: '🍚', quantity: '150 g', available: false },
-      { name: 'Cucumber', icon: '🥒', quantity: '½', available: false },
-      { name: 'Fresh dill', icon: '🌿', quantity: 'A few sprigs', available: false },
-      { name: 'Lemon', icon: '🍋', quantity: '1', available: true },
-      { name: 'Olive oil', icon: '🫒', quantity: '1 tbsp', available: true }
+      { name: 'Salmon fillet', icon: '🐟', quantity: '2' },
+      { name: 'Couscous', icon: '🍚', quantity: '150 g' },
+      { name: 'Cucumber', icon: '🥒', quantity: '½' },
+      { name: 'Fresh dill', icon: '🌿', quantity: 'A few sprigs' },
+      { name: 'Lemon', icon: '🍋', quantity: '1' },
+      { name: 'Olive oil', icon: '🫒', quantity: '1 tbsp' }
     ]
   }
 ];
@@ -199,7 +199,7 @@ let activeRecipe = null;
 let inventoryFilter = 'All';
 let inventoryQuery = '';
 let recipeQuery = '';
-let recipeFilter = 'All';
+let servings = 2;
 let cookStep = 0;
 let timerSeconds = 0;
 let timerInterval = null;
@@ -211,23 +211,33 @@ let voiceRestartTimeout = null;
 let lastVoiceTranscript = '';
 let ratChefVoiceMuted = false;
 let stepReadOnce = false;
-let selectedTimeFilters = [];
-let selectedDifficultyFilters = [];
+
 
 function resetState(showMessage = false) {
   state = {
-    products: structuredClone(initialProducts),
+    products: initialProducts.map(({qty, days, ...item}) => {
+      const {amount, unit} = parseShoppingQuantity(qty);
+      return {...item, amount, unit: unit.replace(/s$/, ''), expiry:localDate(days)};
+    }).concat([
+      ['Courgette','🥒',2,'unit'], ['Aubergine','🍆',2,'unit'], ['Red pepper','🫑',2,'unit'],
+      ['Garlic','🧄',8,'clove'], ['Fresh herbs','🌿',1,'bunch'], ['Olive oil','🫒',250,'ml'],
+      ['Vegetable stock','🥣',500,'ml'], ['Lemon','🍋',2,'unit']
+    ].map(([name,icon,amount,unit], i) => ({id:i+10,name,icon,amount,unit,expiry:localDate(10),
+      category:['Olive oil','Vegetable stock'].includes(name) ? 'Pantry' : name === 'Lemon' ? 'Fruit' : 'Vegetables'}))),
     shopping: [
-      { name: 'Milk', qty: '1 litre' },
-      { name: 'Cheese', qty: '200 g' },
-      { name: 'Basil', qty: '1 bunch' }
+      {name:'Milk', amount:1, unit:'litre'},
+      {name:'Cheese', amount:1, unit:'pack'},
+      {name:'Basil', amount:1, unit:'bunch'}
     ],
+    savedRecipes: new Set(),
     recipeSubstitutions: {}
   };
   stopVoiceControl();
   stopTimer();
-  selectedTimeFilters = [];
-  selectedDifficultyFilters = [];
+  quickFilters.clear();
+  recipeOptions = {...defaultRecipeOptions};
+  inventoryQuery = recipeQuery = '';
+  inventoryFilter = 'All';
   route = 'home'; history = []; activeRecipe = null; cookStep = 0; stepReadOnce = false;
   render();
   if (showMessage) showToast('Prototype reset and ready to use.');
@@ -238,9 +248,10 @@ function go(next, push = true) {
     stopVoiceControl();
     if (timerStatus === 'running') pauseTimer(false);
   }
+  if (route === 'recipes' && !['recipes','recipe-detail'].includes(next)) recipeQuery = '';
   if (push && route !== next) history.push(route);
   route = next;
-  modalLayer.innerHTML = '';
+  if (modalLayer.firstElementChild) closeModal();
   screen.scrollTop = 0;
   render();
 }
@@ -281,56 +292,66 @@ function bindRouteButtons() {
 }
 
 function renderHome() {
-  const expiring = state.products.filter(p => p.days <= 3).length;
+  const expiringCount = state.products.filter(expiring).length;
+  const availableCount = state.products.filter(product => expiryDays(product) >= 0).length;
   screen.innerHTML = `
     <p class="eyebrow">Your kitchen, one step ahead</p>
     <h1>Good evening, Bruno.</h1>
     <p class="subtitle">What shall we cook today?</p>
-    <div class="search-wrap"><input class="search" id="homeSearch" placeholder="Search recipes or ingredients…" aria-label="Search recipes or ingredients"></div>
+    <form class="search-row" id="homeSearchForm"><div class="search-wrap"><input class="search" id="homeSearch" placeholder="Search recipes or ingredients…" aria-label="Search recipes or ingredients"></div><button class="primary">Search</button></form>
     <div class="quick-grid">
-      <button class="quick-action" data-route="recipes"><span>🍽</span>Find recipes</button>
-      <button class="quick-action" data-route="inventory"><span class="fridge-icon" aria-hidden="true"><i></i></span>Add product</button>
-      <button class="quick-action" data-route="shopping"><span>🛒</span>Shopping list</button>
-      <button class="quick-action" id="expiryShortcut"><span>⏳</span>Expiring soon</button>
+      <button class="quick-action" data-route="recipes"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h12l2 2v16H5z M8 8h8 M8 12h8 M8 16h6"/></svg>Find recipes</button>
+      <button class="quick-action" id="homeAddProduct"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v17H6z M6 9h12 M9 6v1 M9 12v3 M8 20v2 M16 20v2"/></svg>Add product</button>
+      <button class="quick-action" data-route="shopping"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h3l3 11h11l3-8H6 M9 20h.01 M18 20h.01"/></svg>Shopping list</button>
+      <button class="quick-action" id="expiryShortcut"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12 M6 21h12 M7 3v4l5 5-5 5v4 M17 3v4l-5 5 5 5v4"/></svg>Expiring soon</button>
     </div>
     <div class="section-heading"><h2>Suggested for you</h2><button class="text-button" data-route="recipes">See all</button></div>
     ${featureRecipe(recipes[0])}
     <div class="section-heading"><h2>Your inventory</h2><button class="text-button" data-route="inventory">View all</button></div>
     <div class="stats">
-      <div class="stat"><strong>${state.products.length}</strong><span>items available</span></div>
-      <div class="stat warn"><strong>${expiring}</strong><span>expiring soon</span></div>
-      <div class="stat alert"><strong>2</strong><span>running low</span></div>
+      <div class="stat"><strong>${availableCount}</strong><span>items available</span></div>
+      <div class="stat warn"><strong>${expiringCount}</strong><span>expiring soon</span></div>
+
     </div>
     <div class="home-ratchef-note">
       <img src="RatChef_Mascot.png" alt="" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
       <span class="home-ratchef-fallback" hidden aria-hidden="true">🐀👨‍🍳</span>
       <p>“I can't wait to get started!”</p>
     </div>`;
-  document.querySelector('.recipe-feature').onclick = () => openRecipe('ratatouille');
+  const featured = document.querySelector('.recipe-feature');
+  featured.onclick = () => openRecipe('ratatouille');
+  featured.onkeydown = event => {
+    if (['Enter',' '].includes(event.key)) { event.preventDefault(); featured.click(); }
+  };
   document.querySelector('#expiryShortcut').onclick = () => { inventoryFilter = 'Expiring'; go('inventory'); };
-  document.querySelector('#homeSearch').onkeydown = e => { if (e.key === 'Enter') { recipeQuery = e.target.value; go('recipes'); } };
+  document.querySelector('#homeSearchForm').onsubmit = event => {
+    event.preventDefault();
+    recipeQuery = document.querySelector('#homeSearch').value.trim();
+    go('recipes');
+  };
+  document.querySelector('#homeAddProduct').onclick = () => { go('inventory'); openAddMethod(); };
 }
 
 function featureRecipe(r) {
   return `<article class="card recipe-feature" tabindex="0" role="button" aria-label="Open ${r.name}">
     ${renderRecipeArt(r)}
-    <div class="recipe-copy"><h3>${r.name}</h3><div class="meta-row"><span class="recipe-meta-pill recipe-time-pill">◷ ${r.time} min</span><span class="recipe-meta-pill difficulty-${String(r.difficulty).toLowerCase()}">◇ ${r.difficulty}</span></div><span class="status-chip">✓ ${r.match}</span></div>
+    <div class="recipe-copy"><h3>${r.name}</h3><div class="meta-row"><span class="recipe-meta-pill recipe-time-pill">◷ ${r.time} min</span><span class="recipe-meta-pill difficulty-${String(r.difficulty).toLowerCase()}">◇ ${r.difficulty}</span></div>${recipeBadge(r)}</div>
   </article>`;
 }
 
 function renderInventory() {
   let items = [...state.products];
-  if (inventoryFilter === 'Expiring') items = items.filter(p => p.days <= 3);
+  if (inventoryFilter === 'Expiring') items = items.filter(expiring);
   else if (inventoryFilter !== 'All') items = items.filter(p => p.category === inventoryFilter);
   if (inventoryQuery) items = items.filter(p => p.name.toLowerCase().includes(inventoryQuery.toLowerCase()));
   const sort = window.inventorySort || 'expiry';
-  if (sort === 'expiry') items.sort((a,b) => a.days - b.days);
+  if (sort === 'expiry') items.sort((a,b) => expiryDays(a) - expiryDays(b) || a.name.localeCompare(b.name));
   if (sort === 'name') items.sort((a,b) => a.name.localeCompare(b.name));
   screen.innerHTML = `
     <h1>Inventory</h1><p class="subtitle">Track what you have and use it before it expires.</p>
     <div class="search-wrap"><input class="search" id="inventorySearch" value="${escapeHtml(inventoryQuery)}" placeholder="Search ingredients…"></div>
     <div class="toolbar">
-      ${['All','Vegetables','Dairy','Pantry','Expiring'].map(x => `<button class="chip ${inventoryFilter===x?'active':''}" data-filter="${x}">${x}</button>`).join('')}
+      ${['All', ...Object.keys(categories).filter(category => state.products.some(p => p.category === category)), 'Expiring'].map(x => `<button class="chip ${inventoryFilter===x?'active':''}" data-filter="${x}">${x}</button>`).join('')}
       <select class="sort-select" id="sortProducts" aria-label="Sort products"><option value="expiry" ${sort==='expiry'?'selected':''}>Expiry first</option><option value="name" ${sort==='name'?'selected':''}>A–Z</option></select>
     </div>
     <p class="results-count">${items.length} products · sorted by ${sort === 'expiry' ? 'expiry date' : 'name'}</p>
@@ -338,7 +359,7 @@ function renderInventory() {
     <button class="fab" id="addProduct" aria-label="Add product">+</button>`;
   document.querySelectorAll('[data-filter]').forEach(b => b.onclick = () => { inventoryFilter = b.dataset.filter; renderInventory(); });
   document.querySelector('#sortProducts').onchange = e => { window.inventorySort = e.target.value; renderInventory(); };
-  document.querySelector('#inventorySearch').oninput = e => { inventoryQuery = e.target.value; renderInventory(); document.querySelector('#inventorySearch').focus(); };
+  document.querySelector('#inventorySearch').oninput = e => { inventoryQuery = e.target.value; const caret = e.target.selectionStart; renderInventory(); const input = document.querySelector('#inventorySearch'); input.focus(); input.setSelectionRange(caret, caret); };
   document.querySelectorAll('[data-product-menu]').forEach(button => {
     button.onclick = () => openProductMenu(Number(button.dataset.productMenu));
   });
@@ -346,13 +367,15 @@ function renderInventory() {
 }
 
 function productCard(p) {
-  return `<article class="card product-card"><div class="product-icon">${p.icon}</div><div><h3>${p.name}</h3><p>${p.qty}</p><p class="expiry ${p.days <= 3 ? 'soon':''}">${p.days <= 1 ? 'Expires tomorrow' : `Expires in ${p.days} days`}</p></div><button class="kebab" data-product-menu="${p.id}" aria-label="More options for ${p.name}">⋮</button></article>`;
+  return `<article class="card product-card"><div class="product-icon">${p.icon}</div><div><h3>${escapeHtml(p.name)}</h3><p>${quantityText(p.amount,p.unit)}</p><p class="expiry ${expiryDays(p) <= 3 ? 'soon':''}">${expiryLabel(p)}${p.expiry ? ` · <time datetime="${p.expiry}">${p.expiry}</time>` : ''}</p></div><button class="kebab" data-product-menu="${p.id}" aria-label="More options for ${escapeHtml(p.name)}">⋮</button></article>`;
 }
 
 function openProductMenu(id) {
   const product = state.products.find(item => item.id === id);
   if (!product) return;
-  openModal(`<div class="modal-handle"></div><p class="eyebrow">Inventory item</p><h2>${product.icon} ${escapeHtml(product.name)}</h2><p class="subtitle">${escapeHtml(product.qty)} · ${product.days <= 1 ? 'Expires tomorrow' : `Expires in ${product.days} days`}</p><button class="danger" id="removeProduct" style="width:100%">Remove from inventory</button>`);
+  openModal(`<div class="modal-handle"></div><p class="eyebrow">Inventory item</p><h2>${product.icon} ${escapeHtml(product.name)}</h2><p class="subtitle">${quantityText(product.amount,product.unit)} · ${product.category} · ${expiryLabel(product)}${product.expiry ? ` (${product.expiry})` : ''}</p><div class="form-grid"><button class="primary" id="editProduct">Edit product</button><button class="secondary" id="shopProduct">Add to shopping list</button><button class="danger" id="removeProduct">Remove from inventory</button></div>`);
+  document.querySelector('#editProduct').onclick = () => openProductForm(product);
+  document.querySelector('#shopProduct').onclick = () => openShoppingForm(product);
   document.querySelector('#removeProduct').onclick = () => confirmProductRemoval(product);
 }
 
@@ -374,166 +397,251 @@ function openAddMethod() {
 
 function openScanner() {
   openModal(`<div class="modal-handle"></div><p class="eyebrow">Scan barcode</p><h2>Point the barcode at the camera</h2><div class="scanner"><div class="scanner-box"><div class="scanner-line"></div></div></div><button class="primary" id="simulateScan" style="width:100%;margin-top:14px">Simulate milk barcode</button><button class="text-button" id="manualInstead" style="width:100%;margin-top:8px">Enter details manually instead</button>`);
-  document.querySelector('#simulateScan').onclick = () => openProductForm({ name:'Milk', icon:'🥛', qty:1, unit:'litre', days:5, scanned:true });
+  document.querySelector('#simulateScan').onclick = () => openProductForm({name:'Milk', amount:1, unit:'litre', category:'Dairy', scanned:true});
   document.querySelector('#manualInstead').onclick = () => openProductForm();
 }
 
-function openProductForm(data = {}) {
-  const scanned = data.scanned;
-  openModal(`<div class="modal-handle"></div><p class="eyebrow">${scanned?'Product found':'Manual entry'}</p><h2>${scanned?'Milk':'Add a product'}</h2>${scanned?'<div class="availability-banner">✓ Barcode recognised. Check the details before saving.</div>':''}<form class="form-grid" id="productForm"><div class="field"><label>Product name</label><input name="name" required value="${data.name||''}" placeholder="e.g. Milk"></div><div class="field"><label>Quantity</label><input name="quantity" type="number" min="1" required value="${data.qty||1}"></div><div class="field"><label>Unit</label><select name="unit"><option>unit</option><option ${data.unit==='litre'?'selected':''}>litre</option><option>pack</option><option>grams</option></select></div><div class="field"><label>Expiry date</label><input name="expiry" type="date" required value="2026-11-19"></div><button class="primary" type="submit">Add to inventory</button></form>`);
-  document.querySelector('#productForm').onsubmit = e => {
-    e.preventDefault();
-    const fd = new FormData(e.currentTarget); const name = fd.get('name');
-    const icons = { milk:'🥛', cheese:'🧀', bread:'🍞', apple:'🍎' };
-    state.products = state.products.filter(p => p.name.toLowerCase() !== name.toLowerCase());
-    state.products.push({ id:Date.now(), name, icon:icons[name.toLowerCase()]||'🥫', qty:`${fd.get('quantity')} ${fd.get('unit')}`, category: name.toLowerCase()==='milk'?'Dairy':'Pantry', days:5 });
-    closeModal(); inventoryFilter='All'; renderInventory(); showToast(`✓ ${name} added to your inventory.`);
+const categories = {Vegetables:'🥕', Fruit:'🍎', Dairy:'🥛', Pantry:'🥫', Other:'📦'};
+const units = ['unit','pack','bag','bunch','bottle','jar','tin','head','carton','litre','ml','g','kg','clove','cup','tbsp','tsp'];
+const key = name => name.trim().toLowerCase();
+const stockKey = name => ({ basil:'fresh basil', tomato:'tomatoes', egg:'eggs' })[key(name)] || key(name);
+const quantityText = (amount, unit) => `${Math.round(amount * 1000) / 1000} ${unit}${amount > 1 && units.includes(unit) && !['g','kg','ml','tbsp','tsp'].includes(unit) ? (unit === 'bunch' ? 'es' : 's') : ''}`.trim();
+
+function localDate(offset = 0) {
+  const d = new Date();
+  d.setDate(d.getDate() + offset);
+  return [d.getFullYear(), d.getMonth()+1, d.getDate()].map(n => String(n).padStart(2,'0')).join('-');
+}
+
+function expiryDays(product) {
+  return product.expiry ? (Date.parse(product.expiry) - Date.parse(localDate())) / 86400000 : Infinity;
+}
+
+function expiryLabel(product) {
+  const days = expiryDays(product);
+  if (!product.expiry) return 'No expiry date';
+  if (days < 0) return 'Expired';
+  if (days === 0) return 'Expires today';
+  if (days === 1) return 'Expires tomorrow';
+  return `Expires in ${days} days`;
+}
+
+function expiring(product) {
+  return expiryDays(product) >= 0 && expiryDays(product) <= 3;
+}
+
+function quantityFields(amount = 1, unit = 'unit') {
+  return `<label class="field">Quantity<input name="quantity" type="number" min="0.001" max="99999" step="any" required value="${amount}"></label>
+    <label class="field">Unit<select name="unit">${units.map(value => `<option ${unit === value ? 'selected' : ''}>${value}</option>`).join('')}</select></label>`;
+}
+
+function cleanName(form) {
+  const input = form.elements.name;
+  const name = input.value.trim();
+  input.setCustomValidity(name ? '' : 'Enter a product name.');
+  if (!name) input.reportValidity();
+  input.oninput = () => input.setCustomValidity('');
+  return name;
+}
+
+function protectForm(form) {
+  const snapshot = () => new URLSearchParams(new FormData(form)).toString();
+  const original = snapshot();
+  modalLayer.onclick = null;
+  document.querySelector('#closeModal').onclick = () => {
+    if (snapshot() === original || window.confirm('Discard your changes?')) closeModal();
   };
 }
 
-function getFilteredRecipes(customTimes = selectedTimeFilters, customDiffs = selectedDifficultyFilters) {
-  let list = recipes.filter(r => r.name.toLowerCase().includes(recipeQuery.toLowerCase()));
-  if (recipeFilter === 'Under 30 min') list = list.filter(r => r.time <= 30);
-  if (recipeFilter === 'I have everything') list = list.filter(r => getMissingIngredients(r).length === 0);
-
-  if (customTimes.length > 0) {
-    list = list.filter(r => {
-      return customTimes.some(t => {
-        if (t === 'under-30') return r.time <= 30;
-        if (t === 'around-1h') return r.time >= 40 && r.time <= 75;
-        if (t === 'under-90') return r.time <= 90;
-        if (t === 'over-120') return r.time > 120;
-        return false;
-      });
-    });
+function openProductForm(data = {}) {
+  openModal(`<div class="modal-handle"></div><h2>${data.id ? 'Edit product' : data.scanned ? 'Product found' : 'Add a product'}</h2>
+    <form class="form-grid" id="productForm">
+      <label class="field">Product name<input name="name" required maxlength="60" value="${escapeHtml(data.name || '')}"></label>
+      ${quantityFields(data.amount, data.unit)}
+      ${data.id ? '<div class="inline-actions"><button class="secondary" type="button" id="lessStock">− Quantity</button><button class="secondary" type="button" id="moreStock">+ Quantity</button></div>' : ''}
+      <label class="field">Category<select name="category">${Object.keys(categories).map(category => `<option ${category === (data.category || 'Pantry') ? 'selected' : ''}>${category}</option>`).join('')}</select></label>
+      <label class="field">Expiry date (optional)<input name="expiry" type="date" value="${data.expiry || ''}"></label>
+      <p class="form-message" id="expiryHint" role="status"></p><button class="primary">${data.id ? 'Save changes' : 'Add to inventory'}</button>
+    </form>`);
+  const form = document.querySelector('#productForm');
+  if (data.id) {
+    const adjust = direction => {
+      const input = form.elements.quantity;
+      const step = quantityStep(form.elements.unit.value);
+      const amount = input.valueAsNumber || data.amount;
+      input.value = Math.max(0.001, Math.min(99999, Math.round((amount + direction * step) * 1000) / 1000));
+    };
+    document.querySelector('#lessStock').onclick = () => adjust(-1);
+    document.querySelector('#moreStock').onclick = () => adjust(1);
   }
+  const updateHint = () => {
+    document.querySelector('#expiryHint').textContent = expiryDays({expiry:form.elements.expiry.value}) < 0
+      ? 'This date has passed. The product will be marked as expired.' : '';
+  };
+  form.elements.expiry.oninput = updateHint;
+  updateHint();
+  protectForm(form);
+  form.onsubmit = event => {
+    event.preventDefault();
+    const fields = new FormData(form);
+    const name = cleanName(form);
+    if (!name) return;
+    const category = fields.get('category');
+    const product = {id:data.id || Date.now(), name, category, icon:data.category === category && data.icon || categories[category],
+      amount:Number(fields.get('quantity')), unit:fields.get('unit'), expiry:fields.get('expiry')};
+    const duplicates = state.products.filter(item => stockKey(item.name) === stockKey(name) && item.id !== data.id);
+    if (!duplicates.length || data.id && stockKey(data.name) === stockKey(name)) {
+      saveProduct(product);
+      return;
+    }
+    const match = !data.id && duplicates.find(item => item.unit === product.unit && item.expiry === product.expiry && item.category === category);
+    openModal(`<h2>Product already in inventory</h2><p class="subtitle">Keep a separate batch to preserve its quantity and expiry date.</p>
+      <div class="form-grid"><button class="primary" id="separateBatch">Keep separate</button>
+      ${match ? '<button class="secondary" id="mergeBatch">Add to existing stock</button>' : ''}</div>`, 'Back to product details');
+    modalLayer.onclick = null;
+    document.querySelector('#closeModal').onclick = () => openProductForm({...product, id:data.id});
+    document.querySelector('#separateBatch').onclick = () => saveProduct(product);
+    if (match) document.querySelector('#mergeBatch').onclick = () => saveProduct({...match, amount:match.amount + product.amount});
+  };
+}
 
-  if (customDiffs.length > 0) {
-    list = list.filter(r => customDiffs.includes(r.difficulty));
-  }
+function saveProduct(product) {
+  const index = state.products.findIndex(item => item.id === product.id);
+  if (index >= 0) state.products[index] = product;
+  else state.products.push(product);
+  closeModal();
+  inventoryFilter = 'All';
+  inventoryQuery = '';
+  renderInventory();
+  showToast(`${product.name} saved to your inventory.`);
+}
 
-  return list;
+const quickFilters = new Set();
+const defaultRecipeOptions = { time:'', difficulty:'', diet:'', expiry:false, sort:'expiry' };
+let recipeOptions = {...defaultRecipeOptions};
+const diets = {
+  ratatouille:['Vegan','Vegetarian','Gluten-free'],
+  'spinach-rice':['Vegan','Vegetarian','Gluten-free'],
+  omelette:['Vegetarian','Gluten-free'],
+  'chicken-fajita-bowl':['Gluten-free'],
+  'pumpkin-soup':['Vegetarian','Gluten-free'],
+  'chickpea-curry':['Vegan','Vegetarian','Gluten-free']
+};
+
+function matchingStock(ingredient) {
+  return state.products.filter(item => stockKey(item.name) === stockKey(ingredient.name) && expiryDays(item) >= 0);
+}
+
+function expiryScore(recipe) {
+  return recipe.ingredients.filter(item => matchingStock(item).some(expiring)).length;
+}
+
+function getFilteredRecipes(options = recipeOptions) {
+  const query = key(recipeQuery);
+  return recipes.filter(recipe =>
+    (!query || [recipe.name, ...recipe.ingredients.map(item => item.name)].some(name => key(name).includes(query))) &&
+    (!quickFilters.has('available') || !getMissingIngredients(recipe).length) &&
+    (!quickFilters.has('quick') || recipe.time <= 30) &&
+    (!options.time || recipe.time <= Number(options.time)) &&
+    (!options.difficulty || recipe.difficulty === options.difficulty) &&
+    (!options.diet || diets[recipe.id]?.includes(options.diet)) &&
+    (!options.expiry || expiryScore(recipe) > 0) &&
+    (!quickFilters.has('saved') || state.savedRecipes.has(recipe.id))
+  ).sort((a,b) => {
+    if (options.sort === 'time') return a.time - b.time;
+    if (options.sort === 'stock') return getMissingIngredients(a).length - getMissingIngredients(b).length;
+    return expiryScore(b) - expiryScore(a);
+  });
 }
 
 function openRecipeFilterOverlay() {
-  let tempTimes = [...selectedTimeFilters];
-  let tempDiffs = [...selectedDifficultyFilters];
-
-  function getCount() {
-    return getFilteredRecipes(tempTimes, tempDiffs).length;
+  openModal(`<div class="modal-handle"></div><h2>Recipe filters</h2><form class="form-grid" id="recipeFilters">
+    <label class="field">Maximum time<select name="time"><option value="">Any time</option><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option></select></label>
+    <label class="field">Difficulty<select name="difficulty"><option value="">Any difficulty</option><option>Easy</option><option>Medium</option></select></label>
+    <label class="field">Diet<select name="diet"><option value="">Any diet</option><option>Vegetarian</option><option>Vegan</option><option>Gluten-free</option></select></label>
+    <label><input type="checkbox" name="expiry"> Uses ingredients expiring soon</label>
+    <label class="field">Sort by<select name="sort"><option value="expiry">Expiring ingredients</option><option value="time">Shortest time</option><option value="stock">Fewest missing ingredients</option></select></label>
+    <button class="primary" id="applyRecipeFilters">Apply filters</button>
+    <button class="secondary" id="clearRecipeFilters" type="button">Clear all filters</button>
+  </form>`);
+  const form = document.querySelector('#recipeFilters');
+  for (const [name,value] of Object.entries(recipeOptions)) {
+    if (name === 'expiry') form.elements[name].checked = value;
+    else form.elements[name].value = value;
   }
-
-  const timeOptions = [
-    { id: 'under-30', label: 'Less than 30 mins' },
-    { id: 'around-1h', label: '± 1 hour' },
-    { id: 'under-90', label: 'Less than 1.5 hours' },
-    { id: 'over-120', label: 'More than 2 hours' }
-  ];
-
-  const diffOptions = ['Easy', 'Medium', 'Hard'];
-
-  const count = getCount();
-
-  modalLayer.innerHTML = `
-    <div class="modal filter-modal" role="dialog" aria-modal="true" aria-label="Recipe filters">
-      <div class="modal-handle"></div>
-      <div class="filter-overlay-header">
-        <h2>Filters</h2>
-        <button class="filter-close-btn" id="closeFilterOverlay" type="button" aria-label="Close filters">✕</button>
-      </div>
-
-      <div class="filter-section">
-        <h3 class="filter-section-title">Preparation time</h3>
-        ${timeOptions.map(opt => `
-          <label class="filter-checkbox-row">
-            <input type="checkbox" name="timeOption" value="${opt.id}" ${tempTimes.includes(opt.id) ? 'checked' : ''} hidden>
-            <span class="filter-custom-check">✓</span>
-            <span>${opt.label}</span>
-          </label>
-        `).join('')}
-      </div>
-
-      <div class="filter-section">
-        <h3 class="filter-section-title">Preparation difficulty</h3>
-        ${diffOptions.map(diff => `
-          <label class="filter-checkbox-row">
-            <input type="checkbox" name="diffOption" value="${diff}" ${tempDiffs.includes(diff) ? 'checked' : ''} hidden>
-            <span class="filter-custom-check">✓</span>
-            <span>${diff}</span>
-          </label>
-        `).join('')}
-      </div>
-
-      <div class="filter-overlay-footer">
-        <button class="primary filter-apply-btn" id="applyFiltersBtn" type="button">View ${count} ${count === 1 ? 'recipe' : 'recipes'}</button>
-        <button class="filter-clear-btn" id="clearFiltersBtn" type="button">Clear filters</button>
-      </div>
-    </div>
-  `;
-
-  document.querySelector('#closeFilterOverlay').onclick = closeModal;
-  modalLayer.onclick = e => { if (e.target === modalLayer) closeModal(); };
-
-  function updateCheckboxes() {
-    tempTimes = [];
-    document.querySelectorAll('input[name="timeOption"]:checked').forEach(cb => {
-      tempTimes.push(cb.value);
-    });
-    tempDiffs = [];
-    document.querySelectorAll('input[name="diffOption"]:checked').forEach(cb => {
-      tempDiffs.push(cb.value);
-    });
-    const c = getCount();
-    const btn = document.querySelector('#applyFiltersBtn');
-    if (btn) btn.textContent = `View ${c} ${c === 1 ? 'recipe' : 'recipes'}`;
-  }
-
-  document.querySelectorAll('input[name="timeOption"], input[name="diffOption"]').forEach(input => {
-    input.onchange = updateCheckboxes;
-  });
-
-  document.querySelector('#clearFiltersBtn').onclick = () => {
-    selectedTimeFilters = [];
-    selectedDifficultyFilters = [];
-    tempTimes = [];
-    tempDiffs = [];
-    document.querySelectorAll('input[name="timeOption"], input[name="diffOption"]').forEach(cb => { cb.checked = false; });
-    closeModal();
-    renderRecipes();
-    showToast('Filters cleared.');
+  const readOptions = () => ({...Object.fromEntries(new FormData(form)), expiry:form.elements.expiry.checked});
+  const updateCount = () => {
+    const count = getFilteredRecipes(readOptions()).length;
+    document.querySelector('#applyRecipeFilters').textContent = `Show ${count} ${count === 1 ? 'recipe' : 'recipes'}`;
   };
-
-  document.querySelector('#applyFiltersBtn').onclick = () => {
-    selectedTimeFilters = [...tempTimes];
-    selectedDifficultyFilters = [...tempDiffs];
+  form.onchange = updateCount;
+  updateCount();
+  form.onsubmit = event => {
+    event.preventDefault();
+    recipeOptions = readOptions();
     closeModal();
     renderRecipes();
-    const totalFilters = selectedTimeFilters.length + selectedDifficultyFilters.length;
-    showToast(totalFilters > 0 ? `Applied ${totalFilters} ${totalFilters === 1 ? 'filter' : 'filters'}.` : 'Showing all matching recipes.');
+  };
+  document.querySelector('#clearRecipeFilters').onclick = () => {
+    recipeOptions = {...defaultRecipeOptions};
+    quickFilters.clear();
+    closeModal();
+    renderRecipes();
   };
 }
 
 function renderRecipes() {
-  const activeCustomCount = selectedTimeFilters.length + selectedDifficultyFilters.length;
-  let list = getFilteredRecipes();
-
+  const count = ['time','difficulty','diet','expiry'].filter(filter => recipeOptions[filter]).length;
   screen.innerHTML = `
-    <h1>Find a recipe</h1><p class="subtitle">Suggestions use your inventory and prioritise ingredients close to expiry.</p>
-    <div class="availability-banner">🥬 Spinach expires tomorrow · recipes using it appear first.</div>
-    <div class="search-wrap"><input class="search" id="recipeSearch" value="${escapeHtml(recipeQuery)}" placeholder="What would you like to cook?"></div>
+    <h1>Find a recipe</h1><p class="subtitle">Find recipes by name or ingredient.</p>
+    <div class="search-row"><div class="search-wrap"><input class="search" id="recipeSearch" value="${escapeHtml(recipeQuery)}" placeholder="Search recipes or ingredients…" aria-label="Search recipes or ingredients"></div>
+      <button class="secondary" id="clearRecipeSearch" type="button">Clear</button></div>
     <div class="toolbar">
-      ${['All','I have everything','Under 30 min'].map(x => `<button class="chip ${(recipeFilter===x && activeCustomCount===0)?'active':''}" data-recipe-filter="${x}">${x}</button>`).join('')}
-      <button class="chip filter-chip ${activeCustomCount > 0 ? 'active' : ''}" id="openRecipeFilters" type="button" aria-label="Open filter options">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line><line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line></svg>
-        Filters ${activeCustomCount > 0 ? `(${activeCustomCount})` : ''}
-      </button>
+      ${[['available','I have everything'],['quick','30 min or less'],['saved','Saved']].map(([value,label]) =>
+        `<button class="chip ${quickFilters.has(value) ? 'active' : ''}" aria-pressed="${quickFilters.has(value)}" data-recipe-filter="${value}">${label}</button>`).join('')}
+      <button class="chip ${count ? 'active' : ''}" id="openRecipeFilters">Filters${count ? ` (${count})` : ''}</button>
     </div>
-    <p class="results-count">${list.length} matching recipes</p>
-    <div class="recipe-list">${list.map(recipeCard).join('')}</div>`;
-  document.querySelector('#recipeSearch').oninput = e => { recipeQuery=e.target.value; renderRecipes(); document.querySelector('#recipeSearch').focus(); };
-  document.querySelectorAll('[data-recipe-filter]').forEach(b => b.onclick = () => { recipeFilter=b.dataset.recipeFilter; renderRecipes(); });
+    <p class="results-count" id="recipeCount" aria-live="polite"></p>
+    <div class="recipe-list" id="recipeResults"></div>`;
+  const input = document.querySelector('#recipeSearch');
+  const clear = document.querySelector('#clearRecipeSearch');
+  const update = () => {
+    recipeQuery = input.value;
+    clear.hidden = !recipeQuery;
+    updateRecipeResults();
+  };
+  input.oninput = update;
+  clear.onclick = () => { input.value = ''; update(); input.focus(); };
+  document.querySelectorAll('[data-recipe-filter]').forEach(button => button.onclick = () => {
+    const filter = button.dataset.recipeFilter;
+    if (quickFilters.has(filter)) quickFilters.delete(filter);
+    else quickFilters.add(filter);
+    renderRecipes();
+    document.querySelector(`[data-recipe-filter="${filter}"]`).focus();
+  });
   document.querySelector('#openRecipeFilters').onclick = openRecipeFilterOverlay;
-  document.querySelectorAll('[data-recipe]').forEach(c => c.onclick = () => openRecipe(c.dataset.recipe));
+  update();
+}
+
+function updateRecipeResults() {
+  const list = getFilteredRecipes();
+  const order = {expiry:'Expiring ingredients first', time:'Shortest time first', stock:'Fewest missing ingredients first'};
+  document.querySelector('#recipeCount').textContent = `${list.length} recipes · ${order[recipeOptions.sort]}`;
+  document.querySelector('#recipeResults').innerHTML = list.length ? list.map(recipeCard).join('') :
+    `<div class="empty-state">No recipes match your search and filters. ${recipeQuery ? '<button class="text-button" id="emptyClearSearch">Clear search</button>' : 'Try adjusting your filters.'}</div>`;
+  document.querySelectorAll('[data-recipe]').forEach(card => {
+    card.onclick = () => openRecipe(card.dataset.recipe);
+    card.onkeydown = event => {
+      if (['Enter',' '].includes(event.key)) { event.preventDefault(); card.click(); }
+    };
+  });
+  const clear = document.querySelector('#emptyClearSearch');
+  if (clear) clear.onclick = () => document.querySelector('#clearRecipeSearch').click();
+}
+
+function recipeBadge(recipe) {
+  const missing = getMissingIngredients(recipe).length;
+  return `<span class="status-chip ${missing ? 'missing' : ''}">${missing ? `${missing} missing` : '✓ You have everything'}</span>`;
 }
 
 function recipeCard(r) {
@@ -551,15 +659,43 @@ function recipeCard(r) {
 }
 
 function getMissingIngredients(recipe) {
-  return (recipe.ingredients || []).filter(item => !item.available);
+  return recipe.ingredients.filter(item => !ingredientAvailable(item));
 }
 
-function openRecipe(id) { activeRecipe = recipes.find(r => r.id === id); if (activeRecipe) go('recipe-detail'); }
+function scaledQuantity(text) {
+  const parsed = parseShoppingQuantity(text);
+  if (!parsed) return text;
+  return quantityText(parsed.amount * servings / 2, parsed.unit.replace(/^(clove|cup|bag|bunch|unit)s$/, '$1'));
+}
+
+function ingredientAvailable(ingredient) {
+  const stock = matchingStock(ingredient);
+  if (!stock.length) return false;
+  const needed = parseShoppingQuantity(scaledQuantity(ingredient.quantity));
+  if (!needed) return true;
+  const unit = stockUnit(needed.unit);
+  const compatible = stock.filter(item => stockUnit(item.unit) === unit);
+  return compatible.length > 0 && compatible.reduce((total,item) => total + comparableAmount(item.amount,item.unit),0) >= comparableAmount(needed.amount,needed.unit);
+}
+
+function stockUnit(unit) {
+  unit = unit.replace(/^(small|medium|large) /, '');
+  if (['','medium','small','large','unit','units'].includes(unit)) return 'unit';
+  if (['g','kg'].includes(unit)) return 'g';
+  if (['ml','litre','litres','tbsp','tsp'].includes(unit)) return 'ml';
+  return unit.replace(/^(clove|cup|bag|bunch|pack|tin|jar)s$/, '$1');
+}
+
+function comparableAmount(amount, unit) {
+  return amount * ({kg:1000, litre:1000, litres:1000, tbsp:15, tsp:5}[unit] || 1);
+}
+
+function openRecipe(id) { servings = 2; activeRecipe = recipes.find(r => r.id === id); if (activeRecipe) go('recipe-detail'); }
 
 function renderRecipeDetail() {
   const r = activeRecipe || recipes[0];
   activeRecipe = r;
-  const ingredients = r.ingredients || [];
+  const ingredients = r.ingredients.map(item => ({...item, available:ingredientAvailable(item)}));
   const missingIngredients = getMissingIngredients(r);
   const missingCount = missingIngredients.length;
   const hasMissing = missingCount > 0;
@@ -573,13 +709,12 @@ function renderRecipeDetail() {
     <div class="detail-body">
       <p class="eyebrow">Recipe preview</p>
       <h1>${escapeHtml(r.name)}</h1>
-      <div class="recipe-description" tabindex="0" aria-label="Recipe description">
-        ${escapeHtml(r.description)}
-      </div>
+      <p class="recipe-description">${escapeHtml(r.description.split(/(?<=[.!?]) /)[0])}</p>
+      <details class="recipe-more"><summary>Read more</summary><p>${escapeHtml(r.description.split(/(?<=[.!?]) /).slice(1).join(' '))}</p></details>
       <div class="meta-row recipe-meta-row" aria-label="Recipe details">
         <span class="recipe-meta-pill recipe-time-pill">◷ ${r.time} min</span>
         <span class="recipe-meta-pill ${difficultyClass}">◇ ${escapeHtml(r.difficulty)} difficulty</span>
-        <span class="recipe-meta-pill recipe-servings-pill">♙ 2 servings</span>
+        <label class="servings-field">Servings <select id="recipeServings">${[1,2,3,4,5,6].map(value => `<option ${value === servings ? 'selected' : ''}>${value}</option>`).join('')}</select></label>
       </div>
       <div class="availability-banner ${hasMissing ? 'is-missing' : 'is-available'}" role="status">
         ${hasMissing
@@ -595,12 +730,13 @@ function renderRecipeDetail() {
           <div class="ingredient-row ${item.available ? 'is-available' : 'is-missing'}" role="listitem">
             <span class="ingredient-icon" aria-hidden="true">${item.icon}</span>
             <span class="ingredient-name">${escapeHtml(item.name)}</span>
-            <strong class="ingredient-quantity">${escapeHtml(item.quantity)}</strong>
+            <strong class="ingredient-quantity">${escapeHtml(scaledQuantity(item.quantity))}</strong>
             <span class="ingredient-state ${item.available ? 'available' : 'missing'}" aria-label="${item.available ? 'Available' : 'Missing'}">${item.available ? '✓' : '!'}</span>
           </div>`).join('')}
       </div>
       <div class="detail-actions">
-        <button class="secondary" id="shoppingFromRecipe">${hasMissing ? 'Add missing item to shopping list' : 'Save recipe'}</button>
+        <button class="secondary" id="shoppingFromRecipe">${hasMissing ? 'Add missing ' + (missingCount === 1 ? 'item' : 'items') + ' to shopping list' : (state.savedRecipes.has(r.id) ? 'Unsave recipe' : 'Save recipe')}</button>
+        ${hasMissing ? `<button class="secondary" id="saveRecipe">${state.savedRecipes.has(r.id) ? 'Unsave recipe' : 'Save recipe'}</button>` : ''}
         ${hasGuide
           ? '<button class="primary" id="startCooking">Start cooking →</button>'
           : '<button class="primary" id="startCooking" disabled>Guide coming soon</button>'}
@@ -608,17 +744,26 @@ function renderRecipeDetail() {
       <p class="guide-availability-note">${hasGuide ? 'A guided cooking sequence is available for this recipe.' : 'You can explore the full recipe and ingredient list. Its guided cooking sequence is coming soon.'}</p>
     </div>`;
 
+  const servingsSelect = document.querySelector('#recipeServings');
+  servingsSelect.onchange = () => {
+    servings = Number(servingsSelect.value);
+    renderRecipeDetail();
+    document.querySelector('#recipeServings').focus();
+  };
+  const save = () => {
+    const saved = state.savedRecipes.has(r.id);
+    if (saved) state.savedRecipes.delete(r.id);
+    else state.savedRecipes.add(r.id);
+    renderRecipeDetail();
+    document.querySelector(hasMissing ? '#saveRecipe' : '#shoppingFromRecipe').focus();
+    showToast(saved ? 'Recipe removed from Saved.' : 'Recipe added to Saved.');
+  };
+  const saveButton = document.querySelector('#saveRecipe');
+  if (saveButton) saveButton.onclick = save;
   document.querySelector('#shoppingFromRecipe').onclick = () => {
-    if (hasMissing) {
-      missingIngredients.forEach(item => {
-        if (!state.shopping.some(entry => entry.name.toLowerCase() === item.name.toLowerCase() && !entry.done)) {
-          state.shopping.unshift({ name: item.name, qty: item.quantity });
-        }
-      });
-      showToast(`Added ${missingCount} missing ${missingCount === 1 ? 'ingredient' : 'ingredients'} to the shopping list.`);
-    } else {
-      showToast('Recipe saved for this demo session.');
-    }
+    if (!hasMissing) { save(); return; }
+    const items = missingIngredients.map(item => ({name:item.name, ...purchaseQuantity(item)}));
+    reviewShoppingItems(items);
   };
 
   document.querySelector('#startCooking').onclick = () => {
@@ -638,7 +783,7 @@ const substituteOptions = {
 };
 
 function getSubstituteOptions(ingredient) {
-  return substituteOptions[ingredient.name.toLowerCase()] || ['Parmesan', 'Fresh parsley', 'Baby spinach'];
+  return substituteOptions[key(ingredient.name)] || [];
 }
 
 function renderMissingIngredients() {
@@ -653,12 +798,12 @@ function renderMissingIngredients() {
         ${missing.map((item, index) => `
           <div class="missing-screen-row">
             <span class="ingredient-icon" aria-hidden="true">${item.icon}</span>
-            <div class="missing-screen-item-copy"><strong>${escapeHtml(item.name)}</strong><small>Needed: ${escapeHtml(item.quantity)}</small></div>
+            <div class="missing-screen-item-copy"><strong>${escapeHtml(item.name)}</strong><small>Needed: ${escapeHtml(scaledQuantity(item.quantity))}</small></div>
             <span class="missing-screen-badge">Missing</span>
             <label class="substitute-field" for="substitute-${index}">
               <span>Replace with</span>
               <select id="substitute-${index}" data-substitute-index="${index}">
-                <option value="">Choose a substitute…</option>
+                <option value="">${getSubstituteOptions(item).length ? 'Choose a substitute…' : 'No substitute available'}</option>
                 ${getSubstituteOptions(item).map(option => `<option value="${escapeHtml(option)}">${escapeHtml(option)}</option>`).join('')}
               </select>
             </label>
@@ -668,7 +813,7 @@ function renderMissingIngredients() {
       <div class="missing-screen-actions">
         <button class="secondary" id="cancelMissing">Cancel</button>
         <button class="secondary" id="cookWithout">Cook without</button>
-        <button class="primary" id="replaceAndCook">Replace &amp; cook</button>
+        <button class="primary" id="replaceAndCook" ${missing.some(item => !getSubstituteOptions(item).length) ? 'disabled' : ''}>Replace &amp; cook</button>
       </div>
     </div>`;
 
@@ -680,8 +825,8 @@ function renderMissingIngredients() {
     missing.forEach((item, index) => {
       const select = document.querySelector(`#substitute-${index}`);
       const choice = select ? select.value : '';
-      if (!choice) incomplete = true;
-      else selections[item.name] = choice;
+      if (!choice && getSubstituteOptions(item).length) incomplete = true;
+      else if (choice) selections[item.name] = choice;
     });
     if (incomplete) {
       showToast('Choose a substitute for each missing ingredient, or use Cook without.');
@@ -721,14 +866,14 @@ function prepareCurrentStepTimer(step) {
 
 function timerControlsMarkup() {
   if (timerStatus === 'done' || timerStatus === 'skipped') {
-    return `<span class="timer-finished-label">${timerStatus === 'done' ? 'Timer complete' : 'Timer skipped'}</span>`;
+    return `<button class="timer-action timer-start" id="restartTimer">Restart timer</button>`;
   }
   const primary = timerStatus === 'idle'
     ? '<button class="timer-action timer-start" id="startTimer">START</button>'
     : timerStatus === 'running'
       ? '<button class="timer-action timer-pause" id="pauseTimer">PAUSE</button>'
       : '<button class="timer-action timer-start" id="resumeTimer">RESUME</button>';
-  return `${primary}<button class="timer-action timer-skip" id="skipTimer">SKIP</button>`;
+  return `${primary}<button class="timer-action timer-skip" id="skipTimer">Skip timer…</button>`;
 }
 
 function microphoneIconMarkup(isMuted) {
@@ -763,16 +908,12 @@ function renderCooking() {
         </div>
       </header>
 
-      <section class="cook-video-placeholder" aria-label="Step video demonstration">
+      <section class="cook-video-placeholder" aria-label="Step demonstration">
         <div class="cook-video-frame${step.gif ? ' has-gif' : ''}">
           ${step.gif ? `<img class="cook-video-gif" src="${escapeHtml(step.gif)}" data-gif-src="${escapeHtml(step.gif)}" alt="${escapeHtml(step.title)} demonstration" hidden onerror="this.hidden=true;this.dataset.failed='true'">` : ''}
-          <span class="cook-video-scene" aria-hidden="true">${step.icon || '🍳'}</span>
-          <span class="cook-video-tag">STEP VIDEO DEMONSTRATION</span>
-          <button class="play-button" id="playDemo" type="button" aria-label="Play ${escapeHtml(step.title)} video demonstration" aria-pressed="false">▶</button>
-          <span class="cook-video-duration">${step.gif ? 'GIF' : '1:20'}</span>
+          <button class="play-button" id="playDemo" type="button" aria-label="Play ${escapeHtml(step.title)} demonstration" aria-pressed="false">${mediaIcon(false)}</button>
         </div>
         <div class="cook-video-copy">
-          <span>WATCH THE TECHNIQUE</span>
           <strong>${escapeHtml(step.media || `${step.title} demonstration`)}</strong>
         </div>
       </section>
@@ -809,16 +950,18 @@ function renderCooking() {
         <div class="cook-controls">
           <button class="secondary cook-control-button" id="previousStep" ${cookStep === 0 ? 'disabled' : ''}>← Previous</button>
           <button class="secondary cook-control-button" id="repeatStep">↻ Repeat</button>
-          <div class="next-step-stack">
-            <button class="mic-toggle ${voiceEnabled ? 'is-on is-listening' : ''}" id="voiceControl" type="button" aria-label="${voiceLabel}" aria-pressed="${voiceEnabled}" title="${voiceLabel}">${microphoneIconMarkup(!voiceEnabled)}</button>
-            <button class="primary cook-next-button" id="nextStep">${cookStep === steps.length - 1 ? 'Finish →' : 'Next →'}</button>
-          </div>
+          <button class="primary cook-next-button" id="nextStep">${cookStep === steps.length - 1 ? 'Finish →' : 'Next →'}</button>
+        </div>
+        <div class="voice-help-row">
+          <button class="mic-toggle ${voiceEnabled ? 'is-on is-listening' : ''}" id="voiceControl" type="button" aria-label="${voiceLabel}" aria-pressed="${voiceEnabled}">${microphoneIconMarkup(!voiceEnabled)} ${voiceEnabled ? 'Listening' : 'Microphone off'}</button>
+          <button class="text-button" id="voiceHelp" type="button">Voice commands</button>
+          <small>Try “RatChef, next”.</small>
         </div>
         ${voiceEnabled ? `
           <div class="voice-status-bar" aria-live="polite">
             <div style="display:flex;align-items:center;gap:6px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">
               <span class="voice-status-dot"></span>
-              <span id="voiceHeardStatus">${lastVoiceTranscript ? `Heard: “${escapeHtml(lastVoiceTranscript)}”` : (stepReadOnce ? 'Listening… say “repeat”, “video”, “next”' : 'Listening… say “read step”, “video”, “next”')}</span>
+              <span id="voiceHeardStatus">${lastVoiceTranscript ? `Heard: “${escapeHtml(lastVoiceTranscript)}”` : (stepReadOnce ? 'Listening… say “RatChef, next”' : 'Listening… say “RatChef, read step”')}</span>
             </div>
             <button type="button" class="voice-sim-link" id="openVoiceSim" aria-label="Open voice command simulator">Simulate 💬</button>
           </div>` : ''}
@@ -837,6 +980,7 @@ function renderCooking() {
     speakRatChef(step.text);
   };
   document.querySelector('#voiceControl').onclick = toggleVoiceControl;
+  document.querySelector('#voiceHelp').onclick = showVoiceChoices;
   if (document.querySelector('#openVoiceSim')) {
     document.querySelector('#openVoiceSim').onclick = showVoiceChoices;
   }
@@ -849,7 +993,9 @@ function renderCooking() {
   if (startButton) startButton.onclick = startCurrentTimer;
   if (pauseButton) pauseButton.onclick = () => { pauseTimer(); };
   if (resumeButton) resumeButton.onclick = startCurrentTimer;
-  if (skipButton) skipButton.onclick = skipCurrentTimer;
+  if (skipButton) skipButton.onclick = confirmSkipTimer;
+  const restartButton = document.querySelector('#restartTimer');
+  if (restartButton) restartButton.onclick = restartCurrentTimer;
 }
 
 function moveCookingStep(direction) {
@@ -884,18 +1030,60 @@ function renderCompletion() {
   screen.innerHTML = `
     <div class="cook-screen cook-completion-screen">
       <div class="completion-card">
-        <div class="completion-rat">🎉</div>
+        <img class="completion-rat" src="RatChef_Mascot.png" alt="RatChef">
         <p class="eyebrow">RECIPE COMPLETE</p>
         <h1>${escapeHtml(recipe.name)} is ready.</h1>
-        <p class="subtitle">RatChef says: Nicely done. Your dish is ready to serve.</p>
+        <p class="subtitle">Bon appétit! Your dish is ready to serve.</p>
+        <button class="secondary" id="updateCookedInventory">Review inventory used</button>
         <button class="primary" id="finishRecipe">Done — return home</button>
       </div>
     </div>`;
+  document.querySelector('#updateCookedInventory').onclick = () => reviewCookedInventory(recipe);
   document.querySelector('#finishRecipe').onclick = () => {
     stopTimer();
     go('home');
-    showToast('Bon appétit!');
+
   };
+}
+
+function reviewCookedInventory(recipe) {
+  const candidates = recipe.ingredients.flatMap(ingredient => {
+    const needed = parseShoppingQuantity(scaledQuantity(ingredient.quantity));
+    return matchingStock(ingredient).map(product => {
+      const convertible = needed && stockUnit(needed.unit) === stockUnit(product.unit);
+      const proposed = convertible ? comparableAmount(needed.amount, needed.unit) / comparableAmount(1, product.unit) : 0;
+      return {product, proposed};
+    });
+  });
+  const remaining = new Map();
+  openModal(`<h2>Update inventory</h2><p class="subtitle">Review what you used. Zero leaves a batch unchanged.</p>
+    ${candidates.length ? `<form class="form-grid" id="usedStock">${candidates.map(({product, proposed}) => {
+      const ingredient = stockKey(product.name);
+      const factor = comparableAmount(1, product.unit);
+      const left = remaining.get(ingredient) ?? proposed * factor;
+      const used = proposed > 0 ? Math.min(product.amount, left / factor) : 0;
+      if (proposed > 0) remaining.set(ingredient, Math.max(0, left - used * factor));
+      return `<label class="field">${escapeHtml(product.name)} · ${quantityText(product.amount,product.unit)} in stock${product.expiry ? ` · ${product.expiry}` : ''}
+        <input type="number" name="${product.id}" min="0" max="${product.amount}" step="any" required value="${Math.round(used * 1000) / 1000}"></label>`;
+    }).join('')}<button class="primary">Confirm inventory update</button></form>` : '<p>No matching products are in your inventory.</p>'}`);
+  const form = document.querySelector('#usedStock');
+  if (!form) return;
+  protectForm(form);
+  form.onsubmit = event => {
+    event.preventDefault();
+    for (const [id, used] of new FormData(form)) {
+      const item = state.products.find(product => product.id === Number(id));
+      item.amount = Math.round((item.amount - Number(used)) * 1000) / 1000;
+    }
+    state.products = state.products.filter(item => item.amount > 0);
+    closeModal();
+    document.querySelector('#updateCookedInventory').disabled = true;
+    showToast('Inventory updated.');
+  };
+}
+
+function mediaIcon(paused) {
+  return `<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${paused ? '<path d="M7 5h4v14H7zM14 5h4v14h-4z"/>' : '<path d="m8 5 12 7-12 7z"/>'}</svg>`;
 }
 
 function toggleVideoDemo(action = 'toggle') {
@@ -906,7 +1094,7 @@ function toggleVideoDemo(action = 'toggle') {
   const steps = getActiveCookingSteps();
   const currentStep = steps[cookStep];
   if (currentStep && currentStep.hasVideo === false && !currentStep.gif) {
-    showToast('No video demonstration for this step.');
+    showToast('No demonstration for this step.');
     return;
   }
 
@@ -917,15 +1105,15 @@ function toggleVideoDemo(action = 'toggle') {
 
   const showPlayingState = () => {
     button.setAttribute('aria-pressed', 'true');
-    button.textContent = 'Ⅱ';
-    button.setAttribute('aria-label', 'Pause video demonstration');
+    button.innerHTML = mediaIcon(true);
+    button.setAttribute('aria-label', 'Pause demonstration');
     frame.classList.add('is-playing');
   };
 
   const showPausedState = () => {
     button.setAttribute('aria-pressed', 'false');
-    button.textContent = '▶';
-    button.setAttribute('aria-label', 'Play video demonstration');
+    button.innerHTML = mediaIcon(false);
+    button.setAttribute('aria-label', 'Play demonstration');
     frame.classList.remove('is-playing');
   };
 
@@ -942,7 +1130,7 @@ function toggleVideoDemo(action = 'toggle') {
 
   if (action === 'pause') {
     if (!isPlaying) {
-      showToast('No video demonstration is currently playing.');
+      showToast('No demonstration is currently playing.');
       return;
     }
     clearTimeout(window.videoDemoTimer);
@@ -951,7 +1139,7 @@ function toggleVideoDemo(action = 'toggle') {
       gif.hidden = true;
       gif.dataset.wasPaused = 'true';
     }
-    showToast('Video demonstration paused.');
+    showToast('Demonstration paused.');
     return;
   }
 
@@ -967,7 +1155,7 @@ function toggleVideoDemo(action = 'toggle') {
       gif.src = gifSource;
     }
     showPlayingState();
-    showToast('Restarting video demonstration.');
+    showToast('Restarting demonstration.');
     startPlaceholderPlaybackTimer();
     return;
   }
@@ -984,7 +1172,7 @@ function toggleVideoDemo(action = 'toggle') {
       }
     }
     showPlayingState();
-    showToast(gif ? 'GIF demonstration playing.' : 'Video demonstration playing (placeholder).');
+    showToast(gif ? 'Demonstration playing.' : 'Demonstration playing (placeholder).');
     startPlaceholderPlaybackTimer();
     return;
   }
@@ -1038,7 +1226,7 @@ function toggleVoiceControl() {
       for (let i = event.resultIndex; i < event.results.length; i++) {
         if (event.results[i].isFinal) {
           const phrase = event.results[i][0].transcript;
-          handleVoice(phrase);
+          handleVoice(phrase, true);
         }
       }
     };
@@ -1072,7 +1260,7 @@ function toggleVoiceControl() {
 
     recognition.start();
     renderCooking();
-    showToast('🎙 Voice commands listening! Say "Read step", "Video", "Next"...');
+    showToast('🎙 Voice commands listening! Say “RatChef, next”.');
     speakRatChef('Listening for commands.');
   } catch (error) {
     stopVoiceControl();
@@ -1100,14 +1288,13 @@ function stopVoiceControl() {
 
 function showVoiceChoices() {
   const steps = getActiveCookingSteps();
-  const step = steps[cookStep];
-  const stepHasTimer = Boolean(step && step.timer);
+  const stepHasTimer = timerStepIndex !== null;
 
   const choices = [
     stepReadOnce
       ? { label: 'Repeat instructions', cmd: 'repeat' }
       : { label: 'Read step', cmd: 'read step' },
-    { label: 'Start video demonstration', cmd: 'play video' },
+    { label: 'Start demonstration', cmd: 'play video' },
     { label: 'Restart video', cmd: 'restart video' },
     { label: 'Pause video', cmd: 'pause video' },
     { label: 'Next step', cmd: 'next' },
@@ -1118,7 +1305,8 @@ function showVoiceChoices() {
     choices.push(
       { label: 'Start timer', cmd: 'start timer' },
       { label: 'Pause timer', cmd: 'pause timer' },
-      { label: 'How much time left?', cmd: 'time remaining' }
+      { label: 'Time remaining', cmd: 'time remaining' },
+      { label: 'Restart timer', cmd: 'restart timer' }
     );
   }
 
@@ -1130,7 +1318,7 @@ function showVoiceChoices() {
     <div class="modal-handle"></div>
     <p class="eyebrow">VOICE COMMAND SIMULATOR</p>
     <h2>Simulate a voice command</h2>
-    <p class="subtitle">Available hands-free commands for <strong>Step ${cookStep + 1}</strong> (${stepHasTimer ? 'timer available' : 'no timer on this step'}):</p>
+    <p class="subtitle">Say “RatChef” followed by an exact command. Try the controls below for <strong>Step ${cookStep + 1}</strong> (${stepHasTimer ? 'timer available' : 'no timer on this step'}):</p>
     <div class="form-grid">
       ${choices.map(c => `<button class="secondary voice-choice" data-command="${c.cmd}">“${c.label}”</button>`).join('')}
     </div>
@@ -1158,119 +1346,75 @@ function showVoiceChoices() {
   }
 }
 
-function handleVoice(command) {
-  const steps = getActiveCookingSteps();
-  const raw = String(command || '').trim();
-  const normalised = raw.toLowerCase();
-  lastVoiceTranscript = raw;
+function handleVoice(command, live = false) {
+  if (route !== 'cooking') return;
+  const step = getActiveCookingSteps()[cookStep];
+  if (!step) return;
+  const raw = String(command || '').trim().toLowerCase().replace(/[.!?]+$/, '');
+  if (live && !/^rat\s*chef[ ,:]+/.test(raw)) return;
+  const phrase = raw.replace(/^rat\s*chef[ ,:]+/, '');
+  const actions = {
+    next:() => moveCookingStep(1), 'next step':() => moveCookingStep(1),
+    previous:() => moveCookingStep(-1), 'previous step':() => moveCookingStep(-1),
+    'read step':() => speakRatChef(step.text), repeat:() => speakRatChef(step.text),
+    video:() => toggleVideoDemo(), 'play video':() => toggleVideoDemo('play'),
+    'pause video':() => toggleVideoDemo('pause'), 'restart video':() => toggleVideoDemo('restart'),
+    'start timer':startCurrentTimer, 'resume timer':startCurrentTimer, 'pause timer':pauseTimer,
+    'restart timer':restartCurrentTimer, 'skip timer':confirmSkipTimer,
+    'time remaining':() => speakRatChef(`${Math.floor(timerSeconds / 60)} minutes and ${timerSeconds % 60} seconds remaining.`)
+  };
+  if (!Object.hasOwn(actions, phrase)) {
+    if (!live) showToast('Try “Next”, “Read step”, “Play video”, or “Start timer”.');
+    return;
+  }
+  if ((phrase.includes('timer') || phrase === 'time remaining') && timerStepIndex === null) {
+    showToast('No timer is available yet.');
+    return;
+  }
+  lastVoiceTranscript = phrase;
+  actions[phrase]();
+  const status = document.querySelector('#voiceHeardStatus');
+  if (status) status.textContent = `Heard: “RatChef, ${phrase}”`;
+}
 
-  const step = steps[cookStep];
-  const stepHasTimer = Boolean(step && step.timer);
+function confirmSkipTimer() {
+  openModal('<h2>Skip this timer?</h2><p class="subtitle">The countdown will stop. You can restart it from the full duration.</p><button class="danger" id="confirmSkipTimer">Skip timer</button>', 'Keep timer');
+  document.querySelector('#confirmSkipTimer').onclick = () => { closeModal(); skipCurrentTimer(); };
+}
 
-  // Video demonstration controls
-  if (/\b(video|demonstration|footage|demo)\b/.test(normalised)) {
-    if (/\b(restart|replay|from beginning)\b/.test(normalised)) {
-      toggleVideoDemo('restart');
-    } else if (/\b(pause|stop|halt)\b/.test(normalised)) {
-      toggleVideoDemo('pause');
-    } else if (/\b(start|play|show|watch|resume)\b/.test(normalised)) {
-      toggleVideoDemo('play');
-    } else {
-      toggleVideoDemo('toggle');
-    }
-  }
-  // Next step
-  else if (/\b(next|forward|advance|continue|done|finished|ahead|pr[oó]ximo)\b/.test(normalised)) {
-    moveCookingStep(1);
-    if (cookStep < steps.length) showToast(`🎙 "Next": Step ${cookStep + 1} of ${steps.length}`);
-    else showToast('🎙 Recipe complete!');
-  }
-  // Previous step
-  else if (/\b(previous|prev|back|last|return|anterior)\b/.test(normalised)) {
-    if (cookStep > 0) {
-      moveCookingStep(-1);
-      showToast(`🎙 "Previous": Step ${cookStep + 1} of ${steps.length}`);
-    } else {
-      showToast('Already on the first step.');
-      speakRatChef('You are already on the first step.');
-    }
-  }
-  // Read instructions / Repeat instructions
-  else if (/\b(read|repeat|say|explain|tell|instructions?|what|again|repetir|ler)\b/.test(normalised)) {
-    const isRepeat = /\b(repeat|again|say again|repetir)\b/.test(normalised);
-    const isRead = /\b(read|tell|explain|what|instructions?|ler)\b/.test(normalised);
+function restartCurrentTimer() {
+  const step = getActiveCookingSteps()[timerStepIndex];
+  if (!step || !['done','skipped'].includes(timerStatus)) return;
+  timerStatus = 'idle';
+  timerSeconds = step.timer * 60;
+  document.querySelector('#timerAlert').hidden = true;
+  startCurrentTimer();
+}
 
-    if (isRepeat && !isRead && !stepReadOnce) {
-      showToast('Say "Read step" to hear instructions first.');
-      speakRatChef('Say "read step" to hear the instructions for this step.');
-      if (voiceEnabled) {
-        const heardElem = document.querySelector('#voiceHeardStatus');
-        if (heardElem) heardElem.textContent = 'Tip: Say "Read step" first';
-      }
-    } else {
-      stepReadOnce = true;
-      showToast(`🎙 ${isRepeat ? 'Repeating' : 'RatChef'}: ${step.text}`);
-      speakRatChef(step.text);
-    }
-  }
-  // Timer controls (only allowed if current step has a timer)
-  else if (/\b(timer|cron[oó]metro)\b/.test(normalised) || (/\b(start|begin|run|iniciar|pause|stop|halt|pausar|resume|skip|time|remaining|tempo)\b/.test(normalised) && !/\b(step|video|demonstration)\b/.test(normalised))) {
-    if (!stepHasTimer) {
-      showToast('No timer is available for this step.');
-      speakRatChef('There is no timer for this step.');
-      return;
-    }
+let timerAudio;
 
-    if (/\b(start|begin|run|iniciar)\b/.test(normalised)) {
-      if (timerStatus === 'running') {
-        showToast('Timer is already running.');
-        speakRatChef('Timer is already running.');
-      } else {
-        startCurrentTimer();
-        showToast('🎙 Timer started.');
-        speakRatChef('Timer started.');
-      }
-    } else if (/\b(pause|stop|halt|pausar)\b/.test(normalised)) {
-      if (timerStatus === 'running') {
-        pauseTimer();
-        showToast('🎙 Timer paused.');
-        speakRatChef('Timer paused.');
-      } else {
-        showToast('No timer is currently running to pause.');
-        speakRatChef('No timer is running.');
-      }
-    } else if (/\b(resume|continue timer|unpause)\b/.test(normalised)) {
-      if (timerStatus === 'paused') {
-        startCurrentTimer();
-        showToast('🎙 Timer resumed.');
-        speakRatChef('Timer resumed.');
-      } else {
-        showToast('Timer is not paused.');
-      }
-    } else if (/\b(skip|ignore timer)\b/.test(normalised)) {
-      skipCurrentTimer();
-      showToast('🎙 Timer skipped.');
-      speakRatChef('Timer skipped.');
-    } else if (/\b(time|how much|remaining|left|tempo)\b/.test(normalised)) {
-      if (timerStatus === 'running' || timerStatus === 'paused') {
-        const mins = Math.floor(timerSeconds / 60);
-        const secs = timerSeconds % 60;
-        const timeStr = mins > 0 ? `${mins} minute${mins > 1 ? 's' : ''} and ${secs} seconds` : `${secs} seconds`;
-        showToast(`⏱ ${formatTime(timerSeconds)} remaining`);
-        speakRatChef(`${timeStr} remaining.`);
-      } else {
-        showToast(`Timer is set for ${step.timer} minutes.`);
-        speakRatChef(`Timer is set for ${step.timer} minutes.`);
-      }
-    }
-  }
-  else {
-    showToast(`Command not recognised: "${raw}". Try "Read step", "Next", "Play video", or "Start timer".`);
-    if (voiceEnabled) {
-      const heardElem = document.querySelector('#voiceHeardStatus');
-      if (heardElem) heardElem.textContent = `Unrecognised: "${raw}"`;
-    }
-  }
+function prepareTimerAudio() {
+  const Audio = window.AudioContext || window.webkitAudioContext;
+  if (!Audio) return;
+  try {
+    timerAudio ||= new Audio();
+    timerAudio.resume().catch(() => {});
+  } catch (_) { /* The visual alert is always available. */ }
+}
+
+function announceTimerEnd() {
+  const alert = document.querySelector('#timerAlert');
+  alert.hidden = false;
+  alert.querySelector('span').textContent = 'Cooking timer complete.';
+  navigator.vibrate?.([200,100,200]);
+  if (timerAudio?.state !== 'running') return;
+  const tone = timerAudio.createOscillator();
+  const volume = timerAudio.createGain();
+  volume.gain.value = 0.12;
+  tone.frequency.value = 740;
+  tone.connect(volume).connect(timerAudio.destination);
+  tone.start();
+  tone.stop(timerAudio.currentTime + 0.5);
 }
 
 function startCurrentTimer() {
@@ -1283,17 +1427,19 @@ function startCurrentTimer() {
   const step = steps[timerStepIndex];
   if (!step || !step.timer || timerStatus === 'done' || timerStatus === 'skipped' || timerStatus === 'running') return;
   if (timerSeconds <= 0) timerSeconds = step.timer * 60;
+  prepareTimerAudio();
   timerStatus = 'running';
+  const deadline = Date.now() + timerSeconds * 1000;
   clearInterval(timerInterval);
   timerInterval = setInterval(() => {
-    timerSeconds = Math.max(0, timerSeconds - 1);
+    timerSeconds = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
     if (timerSeconds === 0) {
       clearInterval(timerInterval);
       timerInterval = null;
       timerStatus = 'done';
       updateTimers();
       renderCooking();
-      showToast('⏱ Timer complete.');
+      announceTimerEnd();
     } else {
       updateTimers();
     }
@@ -1320,6 +1466,7 @@ function skipCurrentTimer() {
 }
 
 function stopTimer() {
+  document.querySelector('#timerAlert').hidden = true;
   clearInterval(timerInterval);
   timerInterval = null;
   timerSeconds = 0;
@@ -1338,42 +1485,6 @@ function formatTime(seconds) {
   return `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`;
 }
 
-function renderShopping() {
-  screen.innerHTML = `
-    <p class="eyebrow">Supporting feature</p>
-    <h1>Shopping list</h1>
-    <p class="subtitle">Adjust quantities as you shop, or remove an item when you no longer need it.</p>
-    <div class="shopping-list-card">
-      ${state.shopping.length ? state.shopping.map((item, index) => {
-        const adjustable = parseShoppingQuantity(item.qty) !== null;
-        return `<div class="shopping-list-row">
-          <div class="shopping-item-copy"><strong>${escapeHtml(item.name)}</strong><small>${escapeHtml(item.qty)}</small></div>
-          <div class="shopping-quantity-controls" aria-label="Adjust ${escapeHtml(item.name)} quantity">
-            <button type="button" data-quantity-change="-1" data-shopping-index="${index}" aria-label="Decrease ${escapeHtml(item.name)} quantity" ${adjustable ? '' : 'disabled'}>−</button>
-            <button type="button" data-quantity-change="1" data-shopping-index="${index}" aria-label="Increase ${escapeHtml(item.name)} quantity" ${adjustable ? '' : 'disabled'}>+</button>
-          </div>
-          <button class="shopping-remove-button" type="button" data-remove-shopping="${index}" aria-label="Remove ${escapeHtml(item.name)} from shopping list">×</button>
-        </div>`;
-      }).join('') : '<div class="shopping-empty">Your shopping list is empty.</div>'}
-    </div>
-    <button class="secondary" id="addShopping" style="width:100%;margin-top:14px">+ Add another item</button>`;
-
-  document.querySelectorAll('[data-quantity-change]').forEach(button => {
-    button.onclick = () => adjustShoppingQuantity(Number(button.dataset.shoppingIndex), Number(button.dataset.quantityChange));
-  });
-  document.querySelectorAll('[data-remove-shopping]').forEach(button => {
-    button.onclick = () => {
-      const index = Number(button.dataset.removeShopping);
-      const removed = state.shopping[index];
-      if (!removed) return;
-      state.shopping.splice(index, 1);
-      renderShopping();
-      showToast(`${removed.name} removed from the shopping list.`);
-    };
-  });
-  document.querySelector('#addShopping').onclick=()=>showToast('Manual shopping entry is not available in this prototype.');
-}
-
 function parseShoppingQuantity(value) {
   const match = String(value).trim().match(/^(\d+(?:\.\d+)?|½|¼|¾)\s*(.*)$/);
   if (!match) return null;
@@ -1381,33 +1492,160 @@ function parseShoppingQuantity(value) {
   return { amount, unit: match[2] };
 }
 
-function adjustShoppingQuantity(index, delta) {
-  const item = state.shopping[index];
-  if (!item) return;
-  const parsed = parseShoppingQuantity(item.qty);
-  if (!parsed) return;
-  const nextAmount = Math.max(1, Math.round((parsed.amount + delta) * 100) / 100);
-  const amountText = Number.isInteger(nextAmount) ? String(nextAmount) : String(nextAmount).replace(/0+$/, '').replace(/\.$/, '');
-  item.qty = `${amountText}${parsed.unit ? ` ${parsed.unit}` : ''}`;
-  renderShopping();
+const purchasePackages = {
+  'Olive oil':'bottle', Garlic:'head', 'Fresh basil':'bunch', 'Fresh herbs':'bunch',
+  'Fresh coriander':'bunch', 'Fresh dill':'bunch', 'Vegetable stock':'carton',
+  'Coconut milk':'tin', 'Curry paste':'jar', Pasta:'pack', Rice:'pack', 'Arborio rice':'pack',
+  Cheese:'pack', Parmesan:'pack', Butter:'pack', Cream:'carton', 'White wine':'bottle',
+  Chickpeas:'tin', 'Black beans':'tin', Couscous:'pack', 'Salmon fillet':'pack', 'Chicken breast':'pack'
+};
+
+function purchaseQuantity(ingredient) {
+  const name = ingredient.name;
+  return {amount:1, unit:purchasePackages[name] || 'unit'};
+}
+
+function shoppingOverlap(item) {
+  return matchingStock(item).length > 0;
+}
+
+function reviewShoppingItems(items) {
+  const overlaps = items.filter(shoppingOverlap);
+  const commit = () => {
+    let count = 0;
+    for (const item of items) {
+      if (state.shopping.some(entry => key(entry.name) === key(item.name))) continue;
+      state.shopping.push(item);
+      count++;
+    }
+    closeModal();
+    if (route === 'shopping') renderShopping();
+    showToast(count ? `Added ${count} ${count === 1 ? 'item' : 'items'} to your shopping list.` : 'Already on your shopping list.');
+  };
+  if (!overlaps.length) { commit(); return; }
+  openModal(`<h2>Already in inventory</h2><p class="subtitle">${overlaps.map(item => escapeHtml(item.name)).join(', ')} is already in your inventory. Add to the shopping list anyway?</p>
+    <button class="primary" id="confirmShoppingOverlap">Add anyway</button>`);
+  document.querySelector('#confirmShoppingOverlap').onclick = commit;
+}
+
+function openShoppingForm(item = {}) {
+  openModal(`<h2>Add shopping item</h2><form class="form-grid" id="shoppingForm">
+    <label class="field">Product name<input name="name" required maxlength="60" value="${escapeHtml(item.name || '')}"></label>
+    ${quantityFields(item.amount, item.unit)}<button class="primary">Add to shopping list</button></form>`);
+  const form = document.querySelector('#shoppingForm');
+  protectForm(form);
+  form.onsubmit = event => {
+    event.preventDefault();
+    const name = cleanName(form);
+    if (!name) return;
+    reviewShoppingItems([{name, amount:Number(form.elements.quantity.value), unit:form.elements.unit.value}]);
+  };
+}
+
+function quantityStep(unit) {
+  if (['g','ml'].includes(unit)) return 50;
+  if (['kg','litre'].includes(unit)) return 0.1;
+  return 1;
+}
+
+function quantityLimit(amount) {
+  if (amount <= 0.001) return 'Minimum reached. Use Remove to delete this item.';
+  if (amount >= 99999) return 'Maximum quantity reached.';
+  return '';
+}
+
+function renderShopping(focusSelector) {
+  screen.innerHTML = `
+    <h1>Shopping list</h1><p class="subtitle">Adjust quantities or remove items you no longer need.</p>
+    <div class="shopping-list-card">
+      ${state.shopping.length ? state.shopping.map((item, index) => {
+        return `<div class="shopping-list-row">
+          <div class="shopping-item-copy"><strong>${escapeHtml(item.name)}</strong><small data-quantity-label="${index}">${quantityText(item.amount,item.unit)}</small>
+          ${shoppingOverlap(item) ? '<small class="stock-warning">Already in inventory</small>' : ''}
+          <small class="quantity-limit" aria-live="polite">${quantityLimit(item.amount)}</small></div>
+          <div class="shopping-quantity-controls">
+            <button type="button" data-quantity-change="-1" data-shopping-index="${index}" aria-label="Decrease ${escapeHtml(item.name)} quantity" ${item.amount <= 0.001 ? 'disabled' : ''}>−</button>
+            <input type="number" min="0.001" max="99999" step="any" value="${item.amount}" data-quantity-input="${index}" aria-label="Quantity of ${escapeHtml(item.name)}">
+            <button type="button" data-quantity-change="1" data-shopping-index="${index}" aria-label="Increase ${escapeHtml(item.name)} quantity" ${item.amount >= 99999 ? 'disabled' : ''}>+</button>
+          </div>
+          <button class="shopping-remove-button" type="button" data-remove-shopping="${index}" aria-label="Remove ${escapeHtml(item.name)} from shopping list">×</button>
+        </div>`;
+      }).join('') : '<div class="shopping-empty">Your shopping list is empty.</div>'}
+    </div>
+    <button class="secondary" id="addShopping" style="width:100%;margin-top:14px">+ Add another item</button>`;
+  document.querySelectorAll('[data-quantity-input]').forEach(input => input.onchange = () => {
+    if (!input.value || !input.checkValidity()) { input.reportValidity(); input.value = state.shopping[input.dataset.quantityInput].amount; return; }
+    const index = input.dataset.quantityInput;
+    state.shopping[index].amount = input.valueAsNumber;
+    const row = input.closest('.shopping-list-row');
+    const item = state.shopping[index];
+    row.querySelector('[data-quantity-label]').textContent = quantityText(item.amount, item.unit);
+    row.querySelector('[data-quantity-change="-1"]').disabled = item.amount <= 0.001;
+    row.querySelector('[data-quantity-change="1"]').disabled = item.amount >= 99999;
+    row.querySelector('.quantity-limit').textContent = quantityLimit(item.amount);
+  });
+  document.querySelectorAll('[data-quantity-change]').forEach(button => button.onclick = () => {
+    const index = Number(button.dataset.shoppingIndex);
+    const item = state.shopping[index];
+    const next = Math.round((item.amount + Number(button.dataset.quantityChange) * quantityStep(item.unit)) * 1000) / 1000;
+    item.amount = Math.max(0.001, Math.min(99999, next));
+    renderShopping(`[data-quantity-input="${index}"]`);
+  });
+  document.querySelectorAll('[data-remove-shopping]').forEach(button => button.onclick = () => {
+    const item = state.shopping[Number(button.dataset.removeShopping)];
+    openModal(`<h2>Remove ${escapeHtml(item.name)}?</h2><p class="subtitle">This item will be removed from your shopping list.</p>
+      <button class="danger" id="confirmShoppingRemoval">Remove item</button>`);
+    document.querySelector('#confirmShoppingRemoval').onclick = () => {
+      state.shopping = state.shopping.filter(entry => entry !== item);
+      closeModal();
+      renderShopping('#addShopping');
+      showToast(`${item.name} removed from the shopping list.`);
+    };
+  });
+  document.querySelector('#addShopping').onclick = () => openShoppingForm();
+  if (focusSelector) document.querySelector(focusSelector)?.focus();
 }
 
 function renderOther() {
-  screen.innerHTML = `<p class="eyebrow">Stage 4 prototype</p><h1>About this demo</h1><p class="subtitle">An interaction prototype for Sous-Chef Ratchet. No account or backend is required.</p><article class="card info-card"><h2>Complete flows</h2><ul class="scope-list"><li>Add a product by barcode or manual entry</li><li>Sort inventory with filters</li><li>Discover recipes based on inventory and time required</li><li>Review missing ingredients and choose how to proceed</li><li>Follow guided cooking sequences for supported recipes</li><li>Manual start, pause and skip timers during cooking guides</li><li>Adjust shopping quantities or remove list items</li></ul></article><article class="card info-card"><h2>Intentionally limited</h2><ul class="scope-list"><li>Video demonstrations use placeholders by default; optional GIFs can be configured per step in app.js</li><li>Some catalogue recipes (those with too many missing ingredients) have no cooking guide</li><li>Barcode scanning uses a simulation</li><li>This "Other" tab mentions only these limitations, but is meant to be where most app settings are in a real scenario</li></ul></article><button class="danger" id="resetDemo" style="width:100%">Reset prototype</button>`;
+  screen.innerHTML = `<h1>Help &amp; about</h1><p class="subtitle">An interaction prototype for Sous-Chef Ratchet. No account or backend is required.</p><article class="card info-card"><h2>Complete flows</h2><ul class="scope-list"><li>Add a product by barcode or manual entry</li><li>Sort inventory with filters</li><li>Discover recipes based on inventory and time required</li><li>Review missing ingredients and choose how to proceed</li><li>Follow guided cooking sequences for supported recipes</li><li>Manual start, pause and skip timers during cooking guides</li><li>Adjust shopping quantities or remove list items</li></ul></article><article class="card info-card"><h2>Intentionally limited</h2><ul class="scope-list"><li>Video demonstrations use placeholders by default; optional GIFs can be configured per step in app.js</li><li>Some catalogue recipes (those with too many missing ingredients) have no cooking guide</li><li>Barcode scanning uses a simulation</li><li>Inventory and saved recipes reset when this page is refreshed</li></ul></article><button class="danger" id="resetDemo" style="width:100%">Reset prototype</button>`;
   document.querySelector('#resetDemo').onclick=()=>resetState(true);
 }
 
+let modalReturnFocus;
+
 function openModal(html, cancelLabel = 'Cancel') {
-  modalLayer.innerHTML = `<div class="modal" role="dialog" aria-modal="true">${html}<button class="text-button" id="closeModal" style="width:100%;margin-top:10px">${escapeHtml(cancelLabel)}</button></div>`;
+  if (!modalLayer.firstElementChild) modalReturnFocus = document.activeElement;
+  document.querySelector('#app').inert = true;
+  modalLayer.innerHTML = `<div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalHeading">${html}<button class="text-button" id="closeModal" style="width:100%;margin-top:10px">${escapeHtml(cancelLabel)}</button></div>`;
   document.querySelector('#closeModal').onclick = closeModal;
   modalLayer.onclick = event => { if (event.target === modalLayer) closeModal(); };
+  const heading = modalLayer.querySelector('h2');
+  if (heading) { heading.id = 'modalHeading'; heading.tabIndex = -1; heading.focus(); }
 }
-function closeModal(){ modalLayer.innerHTML=''; }
+function closeModal() {
+  modalLayer.innerHTML = '';
+  document.querySelector('#app').inert = false;
+  modalReturnFocus?.focus();
+  modalReturnFocus = null;
+}
+modalLayer.addEventListener('keydown', event => {
+  if (event.key === 'Escape') document.querySelector('#closeModal')?.click();
+  if (event.key !== 'Tab') return;
+  const controls = [...modalLayer.querySelectorAll('button:not(:disabled), input:not(:disabled), select:not(:disabled)')];
+  const first = controls[0], last = controls.at(-1);
+  if (event.shiftKey && (document.activeElement === first || document.activeElement.id === 'modalHeading')) {
+    event.preventDefault();
+    last?.focus();
+  } else if (!event.shiftKey && document.activeElement === last) {
+    event.preventDefault();
+    first?.focus();
+  }
+});
 function showToast(message){ toast.textContent=message;toast.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>toast.classList.remove('show'),2800); }
 function escapeHtml(s){ return String(s).replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c])); }
 
 document.querySelectorAll('.nav-item').forEach(b=>b.onclick=()=>go(b.dataset.route));
 document.querySelector('.brand').onclick=()=>go('home');
-document.querySelector('.avatar').onclick=()=>go('other');
+document.querySelector('#timerAlert button').onclick = () => { document.querySelector('#timerAlert').hidden = true; };
 backButton.onclick=goBack;
 resetState();
